@@ -2382,41 +2382,6 @@
         "degrees": []
     },
     {
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "90438a15-7320-4a5c-9809-6a3af8f144b3",
-        "title": "Electrical Engineer Intern Co-op",
-        "active": true,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1792016328,
-        "date_posted": 1791936000,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Electrical-Engineer-Co-op-Intern_20261433",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Ottawa, ON, Canada",
-                "normalized": {
-                    "city": "Ottawa",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Hitachi",
         "id": "040797ca-19c6-40f3-ac53-c8aec60aa433",
@@ -3337,41 +3302,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "Ciena",
-        "id": "7b33b6fd-f6cc-443d-908d-c217c9767ef6",
-        "title": "Embedded Software Engineer Co-op",
-        "active": true,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1793312563,
-        "date_posted": 1793232000,
-        "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---Co-op-Winter-2027_R032005",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Ottawa, ON, Canada",
-                "normalized": {
-                    "city": "Ottawa",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     },
     {
         "category": "AI/ML/Data",
@@ -4869,40 +4799,6 @@
         "degrees": [
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Canadian Tire",
-        "id": "a429667e-4913-40e2-8b6a-ff22e64696c8",
-        "title": "Programmer Analyst Intern",
-        "active": true,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1794612247,
-        "date_posted": 1794528000,
-        "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Programmer-Analyst-Intern--12-months----Winter-2027_JR167748",
-        "locations": [
-            "Mississauga, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mississauga, ON, Canada",
-                "normalized": {
-                    "city": "Mississauga",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -27545,40 +27441,6 @@
     },
     {
         "category": "Hardware",
-        "company_name": "Textron",
-        "id": "6af66330-0329-40f5-abaf-5feaf563f36d",
-        "title": "Software Engineer Intern - Sea Systems",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788255827,
-        "date_posted": 1788255603,
-        "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342935",
-        "locations": [
-            "Hunt Valley, Cockeysville, MD"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Hunt Valley, Cockeysville, MD",
-                "normalized": {
-                    "city": "Hunt Valley",
-                    "region": "Cockeysville",
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Hardware",
         "company_name": "Vermeer",
         "id": "1e725c82-1935-4693-9438-52143ad5e19b",
         "title": "Embedded Software Engineer Intern",
@@ -45194,6 +45056,68 @@
         ],
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Tyler Technologies",
+        "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
+        "title": "Software Development Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1790040061,
+        "date_posted": 1790029561,
+        "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+        "locations": [
+            "Yarmouth, ME",
+            "Orono, ME",
+            "Falmouth, ME"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Yarmouth, ME",
+                "normalized": {
+                    "city": "Yarmouth",
+                    "region": "Maine",
+                    "region_code": "ME",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Orono, ME",
+                "normalized": {
+                    "city": "Orono",
+                    "region": "Maine",
+                    "region_code": "ME",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Falmouth, ME",
+                "normalized": {
+                    "city": "Falmouth",
+                    "region": "Maine",
+                    "region_code": "ME",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
         ]
     },
     {
@@ -63276,41 +63200,6 @@
         "degrees": []
     },
     {
-        "category": "Hardware",
-        "company_name": "GlobalFoundries",
-        "id": "2441119b-bd88-48bc-9848-d1e3b43b84af",
-        "title": "Failure Analysis Engineering Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1792622347,
-        "date_posted": 1792540800,
-        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Failure-Analysis-Engineering-Intern--Summer-2027-_JR-2604574",
-        "locations": [
-            "Malta, NY"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Malta, NY",
-                "normalized": {
-                    "city": "Malta",
-                    "region": "New York",
-                    "region_code": "NY",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "GlobalFoundries",
         "id": "64ae06b6-64fe-47e8-bae2-98b8c700c590",
@@ -71480,41 +71369,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "HP Inc.",
-        "id": "76f81261-3cc0-45e5-938b-cc7d06c83756",
-        "title": "Software Quality Assurance Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1793237051,
-        "date_posted": 1793145600,
-        "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4802",
-        "locations": [
-            "SF"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "SF",
-                "normalized": {
-                    "city": "San Francisco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "Quant",
         "company_name": "Akuna Capital",
         "id": "a3e78cea-07e5-4d1e-9f35-f771769f3066",
@@ -71883,40 +71737,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "HP Inc.",
-        "id": "b64d919f-170b-4ad3-aabb-30b23dc31666",
-        "title": "Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1793237957,
-        "date_posted": 1793145600,
-        "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern---HP-IQ_UNI4806-1",
-        "locations": [
-            "SF"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "SF",
-                "normalized": {
-                    "city": "San Francisco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "HP Inc.",
         "id": "4a098ba2-02ea-4b14-babc-3e128389bce8",
@@ -71979,40 +71799,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "HP Inc.",
-        "id": "8e8ee3a0-f39c-46f0-9c25-c1ffceafac8e",
-        "title": "Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1793254533,
-        "date_posted": 1793145600,
-        "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern---HP-IQ_UNI4806",
-        "locations": [
-            "SF"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "SF",
-                "normalized": {
-                    "city": "San Francisco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "category": "Software",
@@ -77064,41 +76850,6 @@
     },
     {
         "category": "Hardware",
-        "company_name": "Tokyo Electron",
-        "id": "9bf07bc4-4118-4283-b715-d53f7129e10f",
-        "title": "Research Scientist Intern - Summer 2027",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1793845137,
-        "date_posted": 1793750400,
-        "url": "https://tel.wd3.myworkdayjobs.com/tel-careers/job/Austin-RiverSouth/Research-Scientist---ATG-Optical-Sensor-Development-Intern--Summer-2027-_R26-02311",
-        "locations": [
-            "Austin, TX"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Austin, TX",
-                "normalized": {
-                    "city": "Austin",
-                    "region": "Texas",
-                    "region_code": "TX",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "category": "Hardware",
         "company_name": "NVIDIA",
         "id": "ebba2264-4c43-465b-b345-797fd47295cd",
         "title": "VLSI Timing Methodology Intern",
@@ -79220,38 +78971,6 @@
         "degrees": [
             "PhD"
         ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "The Federal Reserve System",
-        "id": "c553bd8b-5df6-4e4f-b2aa-ab7731814f81",
-        "title": "Knowledge and Information Management Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1793893335,
-        "date_posted": 1793836800,
-        "url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship---Knowledge-and-Information-Management-Intern_R-0000033908",
-        "locations": [
-            "Atlanta, GA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Atlanta, GA",
-                "normalized": {
-                    "city": "Atlanta",
-                    "region": "Georgia",
-                    "region_code": "GA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Hardware",
@@ -85822,41 +85541,6 @@
         ]
     },
     {
-        "category": "Quant",
-        "company_name": "StepStone Group",
-        "id": "c579fad0-b08a-4e65-a2cf-77f72aa87439",
-        "title": "AI Quant Summer Analyst Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1794439865,
-        "date_posted": 1794426850,
-        "url": "https://boards.greenhouse.io/embed/job_app?token=8368989",
-        "locations": [
-            "La Jolla, San Diego, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "La Jolla, San Diego, CA",
-                "normalized": {
-                    "city": "La Jolla",
-                    "region": "San Diego",
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Riot Games",
         "id": "106335e4-8b55-4297-a586-7b5a6c2cde1c",
@@ -87592,41 +87276,6 @@
         ],
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Amgen",
-        "id": "964f0600-3b5a-41d8-a620-3e3b83c7eba2",
-        "title": "AI-Enabled Knowledge Graphs for Patient Journey Analytics Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1794611297,
-        "date_posted": 1794528000,
-        "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Knowledge-Graph-Applications--Summer-2027-_R-260625",
-        "locations": [
-            "Remote in USA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in USA",
-                "normalized": {
-                    "city": "Remote In Usa",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -95321,42 +94970,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "NVIDIA",
-        "id": "7621fa9b-ec20-4491-982c-595a00ea2cc0",
-        "title": "Technical Marketing Engineer Intern - Digital Biology and Scientific Computing",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1795305819,
-        "date_posted": 1795132800,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Santa Clara, CA",
-                "normalized": {
-                    "city": "Santa Clara",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "NVIDIA",
         "id": "572a3070-6f92-4edc-be94-f839a0986464",
@@ -96516,74 +96129,6 @@
                 "type": "onsite",
                 "unresolved": false,
                 "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Strava",
-        "id": "bb5c00e9-57e3-48fd-8113-a2d429c4d05c",
-        "title": "Software Engineer Intern - Server - User Lifecycle",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1795478445,
-        "date_posted": 1794528000,
-        "url": "https://jobs.ashbyhq.com/Strava/12d85f67-5fac-4dfa-8fd7-a4f886b4a10a/application?embed=true",
-        "locations": [
-            "SF"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "SF",
-                "normalized": {
-                    "city": "San Francisco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Strava",
-        "id": "80590ce8-e65c-44a9-907c-6a3ed264022d",
-        "title": "Machine Learning Engineer Intern - AI/ML Data Products",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1795478446,
-        "date_posted": 1794528000,
-        "url": "https://jobs.ashbyhq.com/Strava/e4e04f82-bc91-4bc1-b775-85b2b2549023/application?embed=true",
-        "locations": [
-            "SF"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "SF",
-                "normalized": {
-                    "city": "San Francisco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
             }
         ],
         "degrees": [
@@ -98072,6 +97617,41 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "ManTech",
+        "id": "907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
+        "title": "C++ Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795649047,
+        "date_posted": 1795649040,
+        "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+        "locations": [
+            "Lexington Park, MD"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Lexington Park, MD",
+                "normalized": {
+                    "city": "Lexington Park",
+                    "region": "Maryland",
+                    "region_code": "MD",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     },
     {
@@ -103867,42 +103447,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "9836ddb1-23e2-48e9-a1d2-508f9e46ab0f",
-        "title": "FPGA Electrical Engineer Intern - Summer 2027",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1795829942,
-        "date_posted": 1795478400,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/FPGA-Electrical-Engineer-Intern--Summer-2027-_01890532",
-        "locations": [
-            "El Segundo, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "El Segundo, CA",
-                "normalized": {
-                    "city": "El Segundo",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Hewlett Packard Enterprise",
         "id": "b47a2ce2-3abe-4509-8fa5-063adec95318",
@@ -104932,6 +104476,426 @@
                     "city": "Fort Collins",
                     "region": "Colorado",
                     "region_code": "CO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "L.L.Bean",
+        "id": "31c47d4d-261e-4d94-a922-da1d8e31f5f2",
+        "title": "Marketing Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795865942,
+        "date_posted": 1794787200,
+        "url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305",
+        "locations": [
+            "Freeport, ME"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Freeport, ME",
+                "normalized": {
+                    "city": "Freeport",
+                    "region": "Maine",
+                    "region_code": "ME",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "PayPal",
+        "id": "ee578e09-1e96-42a3-a37f-d4edd2f67f02",
+        "title": "Machine Learning Engineer PhD Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795917961,
+        "date_posted": 1793836800,
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "PayPal",
+        "id": "078a0d59-f760-49ed-85e4-bee8ad39b32e",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795917961,
+        "date_posted": 1793836800,
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA",
+            "Chicago, IL",
+            "Omaha, NE",
+            "Scottsdale, AZ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Austin, TX",
+                "normalized": {
+                    "city": "Austin",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Chicago, IL",
+                "normalized": {
+                    "city": "Chicago",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Omaha, NE",
+                "normalized": {
+                    "city": "Omaha",
+                    "region": "Nebraska",
+                    "region_code": "NE",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Scottsdale, AZ",
+                "normalized": {
+                    "city": "Scottsdale",
+                    "region": "Arizona",
+                    "region_code": "AZ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "PayPal",
+        "id": "8adab7d9-0cd2-4e50-92c4-f9b5d27db3f8",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795917961,
+        "date_posted": 1793836800,
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "PayPal",
+        "id": "6ddc96e7-7a03-45dd-8835-d381761c26d0",
+        "title": "Machine Learning Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795917961,
+        "date_posted": 1793836800,
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "PayPal",
+        "id": "243281e3-c7a9-42b8-a213-52ebfb710113",
+        "title": "Mobile Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795917961,
+        "date_posted": 1793836800,
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA",
+            "Chicago, IL",
+            "Omaha, NE",
+            "Scottsdale, AZ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Austin, TX",
+                "normalized": {
+                    "city": "Austin",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Chicago, IL",
+                "normalized": {
+                    "city": "Chicago",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Omaha, NE",
+                "normalized": {
+                    "city": "Omaha",
+                    "region": "Nebraska",
+                    "region_code": "NE",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Scottsdale, AZ",
+                "normalized": {
+                    "city": "Scottsdale",
+                    "region": "Arizona",
+                    "region_code": "AZ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "TTM Technologies",
+        "id": "17a13553-3723-4841-bb49-b6cbc0c78591",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795921468,
+        "date_posted": 1788912000,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
+        "locations": [
+            "Farmingdale, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Farmingdale, NY",
+                "normalized": {
+                    "city": "Farmingdale",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "TTM Technologies",
+        "id": "0175b4b6-cb44-4fcb-911c-b32b7c786a9c",
+        "title": "Electrical Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795921396,
+        "date_posted": 1788912000,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineering-Intern_R17947",
+        "locations": [
+            "Syracuse, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Syracuse, NY",
+                "normalized": {
+                    "city": "Syracuse",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "TTM Technologies",
+        "id": "96096863-3345-4809-bfaa-50340dd58a0f",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795921439,
+        "date_posted": 1793923200,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
+        "locations": [
+            "Syracuse, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Syracuse, NY",
+                "normalized": {
+                    "city": "Syracuse",
+                    "region": "New York",
+                    "region_code": "NY",
                     "country": "United States",
                     "country_code": "US"
                 },
@@ -112359,40 +112323,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Canadian Tire",
-        "id": "8a9a71cf-0026-4870-a88b-5296a4e42c67",
-        "title": "Business Operations Analyst Student - Winter 2027",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1788490284,
-        "date_posted": 1788393600,
-        "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Welland-ON/Business-Operations-Analyst-Student--4-months----Winter-2027_JR164928",
-        "locations": [
-            "Welland, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Welland, ON, Canada",
-                "normalized": {
-                    "city": "Welland",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "Tesla",
         "id": "d1e4eec6-2b6b-4b94-a986-8a25822c4666",
@@ -115253,43 +115183,6 @@
         ],
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Procter & Gamble",
-        "id": "839325fc-57c6-4d5b-9db5-a2273ec9dd48",
-        "title": "R&D Intern - AI Research Engineer",
-        "active": true,
-        "terms": [
-            "Summer 2027",
-            "Summer 2026"
-        ],
-        "date_updated": 1790116385,
-        "date_posted": 1790035200,
-        "url": "https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/R-D-PhD-Summer-Intern---AI-Research-Engineer_R000159371",
-        "locations": [
-            "Mason, OH"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mason, OH",
-                "normalized": {
-                    "city": "Mason",
-                    "region": "Ohio",
-                    "region_code": "OH",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -122217,41 +122110,6 @@
                 "raw": "Seattle, WA",
                 "normalized": {
                     "city": "Seattle",
-                    "region": "Washington",
-                    "region_code": "WA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Microsoft",
-        "id": "d4e3c76d-f9b8-472c-9d21-a01ad5a58623",
-        "title": "Applied Scientist Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1791411675,
-        "date_posted": 1791411145,
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393556986141",
-        "locations": [
-            "Redmond, WA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Redmond, WA",
-                "normalized": {
-                    "city": "Redmond",
                     "region": "Washington",
                     "region_code": "WA",
                     "country": "United States",
@@ -134393,38 +134251,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Thales",
-        "id": "7a04abc6-6dbe-4af5-b0ac-c6df3e337263",
-        "title": "Tools and Process Development Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1792793940,
-        "date_posted": 1792713600,
-        "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-en-dveloppement-outils---processus-outill_R0343987-1",
-        "locations": [
-            "Montreal, QC, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Montreal, QC, Canada",
-                "normalized": {
-                    "city": "Montréal",
-                    "region": "Quebec",
-                    "region_code": "QC",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Software",
@@ -148119,41 +147945,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "L3Harris Technologies",
-        "id": "53b6fbdd-d9b3-4517-bc3c-b29a78168ebf",
-        "title": "Data Architect Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1794006758,
-        "date_posted": 1794006629,
-        "url": "https://jobs.l3harris.com/job/Huntsville-Intern,-Data-Architect-AL-35806/1448613300/?ats=successfactors",
-        "locations": [
-            "Huntsville, AL"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Huntsville, AL",
-                "normalized": {
-                    "city": "Huntsville",
-                    "region": "Alabama",
-                    "region_code": "AL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "Product",
         "company_name": "Docusign",
         "id": "0d908546-5e6a-4bc3-9b63-4306b910d816",
@@ -155196,42 +154987,6 @@
         ],
         "degrees": [
             "PhD"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Piedmont Airlines",
-        "id": "a2043ab0-6914-4249-8a29-b54e7ef94e7f",
-        "title": "Safety Data Analytics Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1794611538,
-        "date_posted": 1794528000,
-        "url": "https://aaregional.wd503.myworkdayjobs.com/search/job/Charlotte-NC/Safety-Data-Analytics-Intern_R1014590",
-        "locations": [
-            "Charlotte, NC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Charlotte, NC",
-                "normalized": {
-                    "city": "Charlotte",
-                    "region": "North Carolina",
-                    "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "Associate's"
         ]
     },
     {
@@ -164287,40 +164042,6 @@
         ]
     },
     {
-        "category": "Quant",
-        "company_name": "First PREMIER Bank",
-        "id": "278adf4e-1f34-4ace-b345-17eff150d8df",
-        "title": "Customer Care Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1795568583,
-        "date_posted": 1795478400,
-        "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/Customer-Care-Intern_R-514-1",
-        "locations": [
-            "Sioux Falls, SD"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Sioux Falls, SD",
-                "normalized": {
-                    "city": "Sioux Falls",
-                    "region": "South Dakota",
-                    "region_code": "SD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "The Tech Interactive",
         "id": "98f1165f-bf4b-4417-bbc9-2922776a829d",
@@ -169577,6 +169298,100 @@
         ],
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "category": "Quant",
+        "company_name": "Hudson River Trading",
+        "id": "33d712fe-87e1-49e6-ba71-1dd17d118d63",
+        "title": "Algorithm Developer Intern - Quant Research & Trading",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1795858399,
+        "date_posted": 1783981844,
+        "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
+        "locations": [
+            "London, UK",
+            "NYC",
+            "Singapore"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "London, UK",
+                "normalized": {
+                    "city": "London",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
+            {
+                "raw": "Singapore",
+                "normalized": {
+                    "city": "Singapore",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "ef1ea86c-fd3e-4590-a846-7dd436755c2a",
+        "title": "Electrical Design Engineer-Hardware Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1795908995,
+        "date_posted": 1795824000,
+        "url": "https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Pittsfield, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Pittsfield, MA",
+                "normalized": {
+                    "city": "Pittsfield",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
