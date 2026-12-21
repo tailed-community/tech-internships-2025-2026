@@ -1926,38 +1926,6 @@
         "degrees": []
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "NewsBreak",
-        "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
-        "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1779862876,
-        "date_posted": 1779862836,
-        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4684555006",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mountain View, CA",
-                "normalized": {
-                    "city": "Mountain View",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Software Engineering",
         "company_name": "Meshy",
         "id": "99160221-1059-4cc4-9a0e-6b72009c21e5",
@@ -9744,40 +9712,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "Stifel",
-        "id": "d3e3302c-314b-4f84-aa21-6fa5e88e2bb8",
-        "title": "Data Analyst Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1793428202,
-        "date_posted": 1777037340,
-        "url": "https://stifel.jibeapply.com/jobs/9137?icims=1",
-        "locations": [
-            "St. Louis, MO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "St. Louis, MO",
-                "normalized": {
-                    "city": "St. Louis",
-                    "region": "Missouri",
-                    "region_code": "MO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "7-Eleven",
         "id": "e656a40c-16d2-4889-8ed4-5d2093903682",
         "title": "Development Analyst Intern",
@@ -13483,6 +13417,42 @@
             }
         ],
         "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "1X",
+        "id": "cce4a124-68d8-4941-9fff-ddbee5dfc0b3",
+        "title": "AI Residency Intern",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1783463079,
+        "date_posted": 1783462261,
+        "url": "https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application",
+        "locations": [
+            "San Carlos, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Carlos, CA",
+                "normalized": {
+                    "city": "San Carlos",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
             "Master's",
             "PhD"
         ]
@@ -55319,68 +55289,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "Tyler Technologies",
-        "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
-        "title": "Software Development Intern - Summer 2027",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1790040061,
-        "date_posted": 1790029561,
-        "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-        "locations": [
-            "Yarmouth, ME",
-            "Orono, ME",
-            "Falmouth, ME"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Yarmouth, ME",
-                "normalized": {
-                    "city": "Yarmouth",
-                    "region": "Maine",
-                    "region_code": "ME",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Orono, ME",
-                "normalized": {
-                    "city": "Orono",
-                    "region": "Maine",
-                    "region_code": "ME",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Falmouth, ME",
-                "normalized": {
-                    "city": "Falmouth",
-                    "region": "Maine",
-                    "region_code": "ME",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Waymo",
         "id": "e764c6d5-8016-405f-9cf4-3ab1d55828be",
@@ -72644,6 +72552,41 @@
         ]
     },
     {
+        "category": "Software",
+        "company_name": "Garda Capital Partners",
+        "id": "1099db4b-84db-44c0-abbd-4f3675aaf6e0",
+        "title": "Software Engineer Intern - C#",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1793314441,
+        "date_posted": 1793224115,
+        "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
+        "locations": [
+            "Wayzata, MN"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Wayzata, MN",
+                "normalized": {
+                    "city": "Wayzata",
+                    "region": "Minnesota",
+                    "region_code": "MN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
         "category": "AI/ML/Data",
         "company_name": "HNTB",
         "id": "ef6b7af1-f54f-482d-9423-b99fbbd1c3c7",
@@ -79661,6 +79604,41 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "7-Eleven",
+        "id": "c7ab76aa-55a7-4283-bba4-e4f368c17bd5",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1794265751,
+        "date_posted": 1794182400,
+        "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281",
+        "locations": [
+            "Irving, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Irving, TX",
+                "normalized": {
+                    "city": "Irving",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     },
     {
@@ -90016,6 +89994,56 @@
     {
         "category": "Hardware",
         "company_name": "SambaNova Systems",
+        "id": "22cb20f7-3ffa-407e-b57b-85ff52fd59b5",
+        "title": "DFT Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795650122,
+        "date_posted": 1795628752,
+        "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Austin, TX",
+                "normalized": {
+                    "city": "Austin",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "SambaNova Systems",
         "id": "6d46bd97-4280-40ca-bd51-3faa2b539b99",
         "title": "Post-Silicon Validation Engineer Intern",
         "active": true,
@@ -90025,6 +90053,56 @@
         "date_updated": 1795650122,
         "date_posted": 1795625368,
         "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Austin, TX",
+                "normalized": {
+                    "city": "Austin",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "SambaNova Systems",
+        "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
+        "title": "Physical Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795650122,
+        "date_posted": 1795628400,
+        "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004",
         "locations": [
             "Austin, TX",
             "San Jose, CA"
@@ -101917,68 +101995,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "PNC Financial Services",
-        "id": "bceab5b7-3998-40bc-a91d-81acecd26776",
-        "title": "Data, Modeling, and Analytics Intern - Modeling",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1796687686,
-        "date_posted": 1796601600,
-        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1",
-        "locations": [
-            "Tysons, VA",
-            "Pittsburgh, PA",
-            "East Brunswick, NJ"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Tysons, VA",
-                "normalized": {
-                    "city": "Tysons",
-                    "region": "Virginia",
-                    "region_code": "VA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Pittsburgh, PA",
-                "normalized": {
-                    "city": "Pittsburgh",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "East Brunswick, NJ",
-                "normalized": {
-                    "city": "East Brunswick",
-                    "region": "New Jersey",
-                    "region_code": "NJ",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "Austin Sensing Company",
         "id": "411b17b7-3c4a-4f73-9564-323d83776e76",
@@ -108968,6 +108984,38 @@
         ]
     },
     {
+        "category": "Software",
+        "company_name": "Asana",
+        "id": "13b25bb9-c043-488d-bf92-dee6acd1ef7a",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797032164,
+        "date_posted": 1796934291,
+        "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Vancouver, BC, Canada",
+                "normalized": {
+                    "city": "Vancouver",
+                    "region": "British Columbia",
+                    "region_code": "BC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
         "category": "Hardware",
         "company_name": "Echodyne",
         "id": "7223adb2-db08-4814-bba2-b131c9708c41",
@@ -113922,196 +113970,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "Infleqtion",
-        "id": "e9014c8d-c8f6-4711-85e7-e93bb3c39779",
-        "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797309228,
-        "date_posted": 1797309060,
-        "url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
-        "locations": [
-            "Madison, WI",
-            "Chicago, IL",
-            "Louisville, CO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Madison, WI",
-                "normalized": {
-                    "city": "Madison",
-                    "region": "Wisconsin",
-                    "region_code": "WI",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Chicago, IL",
-                "normalized": {
-                    "city": "Chicago",
-                    "region": "Illinois",
-                    "region_code": "IL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Louisville, CO",
-                "normalized": {
-                    "city": "Louisville",
-                    "region": "Colorado",
-                    "region_code": "CO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Infleqtion",
-        "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
-        "title": "Embedded Systems Intern - Time-Sensitive Networks",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797309225,
-        "date_posted": 1797309058,
-        "url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
-        "locations": [
-            "Madison, WI",
-            "Chicago, IL",
-            "Louisville, CO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Madison, WI",
-                "normalized": {
-                    "city": "Madison",
-                    "region": "Wisconsin",
-                    "region_code": "WI",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Chicago, IL",
-                "normalized": {
-                    "city": "Chicago",
-                    "region": "Illinois",
-                    "region_code": "IL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Louisville, CO",
-                "normalized": {
-                    "city": "Louisville",
-                    "region": "Colorado",
-                    "region_code": "CO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Infleqtion",
-        "id": "2d5d2857-38b6-4593-a92d-e5aca87eac88",
-        "title": "Embedded Systems Intern - Distributed Online Decoders",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797309228,
-        "date_posted": 1797309071,
-        "url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply",
-        "locations": [
-            "Madison, WI",
-            "Chicago, IL",
-            "Louisville, CO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Madison, WI",
-                "normalized": {
-                    "city": "Madison",
-                    "region": "Wisconsin",
-                    "region_code": "WI",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Chicago, IL",
-                "normalized": {
-                    "city": "Chicago",
-                    "region": "Illinois",
-                    "region_code": "IL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Louisville, CO",
-                "normalized": {
-                    "city": "Louisville",
-                    "region": "Colorado",
-                    "region_code": "CO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
         "category": "Software",
         "company_name": "Snap",
         "id": "4946fa27-6e67-48ef-8e6b-8f4c08d8362b",
@@ -114187,102 +114045,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Infleqtion",
-        "id": "3110c179-5239-40a6-a1e8-ba315e63e819",
-        "title": "QGG Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797312921,
-        "date_posted": 1797312630,
-        "url": "https://apply.workable.com/coldquanta/j/7AB448C2A1/apply",
-        "locations": [
-            "Louisville, KY"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Louisville, KY",
-                "normalized": {
-                    "city": "Louisville",
-                    "region": "Kentucky",
-                    "region_code": "KY",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Infleqtion",
-        "id": "0b8e2309-9c13-43ee-a9b6-83e5e78b800e",
-        "title": "Quantum Physicist Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797312925,
-        "date_posted": 1797312631,
-        "url": "https://apply.workable.com/coldquanta/j/084601DB2C/apply",
-        "locations": [
-            "Madison, WI"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Madison, WI",
-                "normalized": {
-                    "city": "Madison",
-                    "region": "Wisconsin",
-                    "region_code": "WI",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Infleqtion",
-        "id": "db5993e3-db90-4772-a60b-484a327a7631",
-        "title": "Test Automation Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797312931,
-        "date_posted": 1797312634,
-        "url": "https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply",
-        "locations": [
-            "Louisville, CO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Louisville, CO",
-                "normalized": {
-                    "city": "Louisville",
-                    "region": "Colorado",
-                    "region_code": "CO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "AI/ML/Data",
@@ -117877,6 +117639,41 @@
                     "city": "Peoria",
                     "region": "Illinois",
                     "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "TerraPower",
+        "id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
+        "title": "AI Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797465241,
+        "date_posted": 1797452921,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Bellevue, WA",
+                "normalized": {
+                    "city": "Bellevue",
+                    "region": "Washington",
+                    "region_code": "WA",
                     "country": "United States",
                     "country_code": "US"
                 },
@@ -125159,83 +124956,6 @@
     },
     {
         "category": "Software",
-        "company_name": "Cisco",
-        "id": "05e075e7-e84c-49bb-8e54-71628fe366b4",
-        "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797635892,
-        "date_posted": 1797635759,
-        "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
-        "locations": [
-            "Research Triangle Park, Durham, NC",
-            "Milpitas, CA",
-            "SF",
-            "San Jose, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Research Triangle Park, Durham, NC",
-                "normalized": {
-                    "city": "Research Triangle Park",
-                    "region": "Durham",
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Milpitas, CA",
-                "normalized": {
-                    "city": "Milpitas",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "SF",
-                "normalized": {
-                    "city": "San Francisco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "San Jose, CA",
-                "normalized": {
-                    "city": "San Jose",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "category": "Software",
         "company_name": "Tesla",
         "id": "51d48261-01f8-4ec1-86ff-726615139a8c",
         "title": "Software Engineer Intern - Vehicle UI Development",
@@ -126173,41 +125893,6 @@
     },
     {
         "category": "Software",
-        "company_name": "Cisco",
-        "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
-        "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797636793,
-        "date_posted": 1797636733,
-        "url": "https://careers.cisco.com/global/en/job/2025924",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "San Jose, CA",
-                "normalized": {
-                    "city": "San Jose",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "category": "Software",
         "company_name": "Rubrik",
         "id": "d91f917d-b78e-4f11-bcaf-7a10532a3a17",
         "title": "Software Engineer Intern - Summer 2027",
@@ -126714,6 +126399,40 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "AbbVie",
+        "id": "1ebf7262-59a4-436a-b566-852705123aaa",
+        "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797808522,
+        "date_posted": 1797802437,
+        "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+        "locations": [
+            "North Chicago, IL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "North Chicago, IL",
+                "normalized": {
+                    "city": "North Chicago",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
         ]
     },
     {
@@ -164626,6 +164345,42 @@
         "degrees": []
     },
     {
+        "category": "Software",
+        "company_name": "Atalanta",
+        "id": "d351a269-c79d-416c-8fab-f91ef363ddee",
+        "title": "Forward Deployed Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1794873242,
+        "date_posted": 1794787200,
+        "url": "https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true",
+        "locations": [
+            "Washington, DC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Washington, DC",
+                "normalized": {
+                    "city": "Washington",
+                    "region": "District of Columbia",
+                    "region_code": "DC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
         "category": "AI/ML/Data",
         "company_name": "NeuroSpark",
         "id": "4457a3bc-0ce3-4869-9d13-4e66ef313c3b",
@@ -166267,40 +166022,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Microsoft",
-        "id": "1f1efbc4-df6d-40b0-b90d-8831e116d0ca",
-        "title": "Research Intern - Machine Learning for Biology and Healthcare",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1795101163,
-        "date_posted": 1795100971,
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075448",
-        "locations": [
-            "Cambridge, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Cambridge, UK",
-                "normalized": {
-                    "city": "Cambridge",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "PhD"
-        ]
     },
     {
         "category": "Hardware",
@@ -168414,6 +168135,76 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Calamos Investments",
+        "id": "eb5a0fb6-8e03-4923-bdf3-46ea4a7a17ae",
+        "title": "Information Technology Research Development Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1795217445,
+        "date_posted": 1795217291,
+        "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487",
+        "locations": [
+            "Naperville, IL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Naperville, IL",
+                "normalized": {
+                    "city": "Naperville",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Calamos Investments",
+        "id": "84967d4b-ab14-49cd-85fd-8c8673edc612",
+        "title": "IT Architecture & Sales Systems Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1795217404,
+        "date_posted": 1795217290,
+        "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64",
+        "locations": [
+            "Naperville, IL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Naperville, IL",
+                "normalized": {
+                    "city": "Naperville",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     },
     {
@@ -184745,38 +184536,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "University of Ottawa",
-        "id": "d4365211-e1bf-4ff2-8a35-2895e03daa45",
-        "title": "Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797033127,
-        "date_posted": 1796947200,
-        "url": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Ottawa, ON, Canada",
-                "normalized": {
-                    "city": "Ottawa",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Hardware",
         "company_name": "Atoms",
         "id": "d26ae2f9-4cb2-45de-b73c-4ea74fe36739",
@@ -187590,6 +187349,43 @@
     {
         "category": "AI/ML/Data",
         "company_name": "WSP",
+        "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
+        "title": "Data Science Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797302702,
+        "date_posted": 1797302523,
+        "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
+        "locations": [
+            "Exton, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Exton, PA",
+                "normalized": {
+                    "city": "Exton",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD",
+            "Associate's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "WSP",
         "id": "ef6d12da-5c94-4dc2-b452-955fce887ee0",
         "title": "Advanced Energy Intern",
         "active": true,
@@ -189250,40 +189046,6 @@
     },
     {
         "category": "Hardware",
-        "company_name": "Intel",
-        "id": "dc6fd4a9-f8d7-461e-9eb6-6b49fe1ec187",
-        "title": "High Speed Serdes Post-Silicon Validation PEY Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797450895,
-        "date_posted": 1797379200,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Toronto, ON, Canada",
-                "normalized": {
-                    "city": "Toronto",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Hardware",
         "company_name": "General Dynamics Mission Systems",
         "id": "f27e8c63-ab67-479b-af77-973c1e800640",
         "title": "Electrical Engineer Intern",
@@ -190593,40 +190355,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Intel",
-        "id": "fe13ac52-d8a3-4789-b368-16f276c11269",
-        "title": "High Speed SerDes Logic Design Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797527932,
-        "date_posted": 1797465600,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Toronto, ON, Canada",
-                "normalized": {
-                    "city": "Toronto",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "category": "Hardware",
@@ -192952,6 +192680,55 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "iA Financial Group",
+        "id": "a5cb8f45-0faa-41ca-9868-b2fe30f4acf0",
+        "title": "Investment Data Management and Governance Analyst Student Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797775575,
+        "date_posted": 1797724800,
+        "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Québec City, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Montreal, QC, Canada",
+                "normalized": {
+                    "city": "Montréal",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Québec City, QC, Canada",
+                "normalized": {
+                    "city": "Québec City",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
