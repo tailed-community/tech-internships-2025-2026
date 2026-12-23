@@ -2056,40 +2056,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "Instead",
-        "id": "ba8c4dd2-2dd5-48f2-a9c4-0c716b61b1db",
-        "title": "Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1780478230,
-        "date_posted": 1780478009,
-        "url": "https://job-boards.greenhouse.io/instead/jobs/7761472003",
-        "locations": [
-            "SF"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "SF",
-                "normalized": {
-                    "city": "San Francisco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "Base Power",
         "id": "425f9072-8894-4abe-aff3-1bf6ccd9c848",
@@ -3611,38 +3577,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Savannah River National Laboratory",
-        "id": "b71d71f5-3279-48fe-9484-0e2755e9f21b",
-        "title": "Software Developer Undergraduate Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1785279486,
-        "date_posted": 1785276728,
-        "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164",
-        "locations": [
-            "North Augusta, SC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "North Augusta, SC",
-                "normalized": {
-                    "city": "North Augusta",
-                    "region": "South Carolina",
-                    "region_code": "SC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Hardware",
@@ -8450,41 +8384,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "AeroVironment",
-        "id": "1138a140-4370-4e0e-8224-e7099e30ae01",
-        "title": "Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1792190004,
-        "date_posted": 1792108800,
-        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_9094",
-        "locations": [
-            "Moorpark, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Moorpark, CA",
-                "normalized": {
-                    "city": "Moorpark",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "Bio-Techne",
         "id": "f3ce0494-256c-4884-acf3-f8db79e4216d",
@@ -12237,38 +12136,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "GE Aerospace",
-        "id": "7657cc4e-e7dc-4150-81a2-75504f3227ad",
-        "title": "Information Technology Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1796688032,
-        "date_posted": 1796601600,
-        "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
-        "locations": [
-            "Bromont, QC, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Bromont, QC, Canada",
-                "normalized": {
-                    "city": "Bromont",
-                    "region": "Quebec",
-                    "region_code": "QC",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Hardware",
         "company_name": "Crane Co.",
         "id": "2b316c6c-284c-4ad3-b34f-858a9bffd772",
@@ -14435,6 +14302,38 @@
         ]
     },
     {
+        "category": "Software",
+        "company_name": "Stellar Science",
+        "id": "ca23e8c8-d634-4b67-96ce-647e34eb388b",
+        "title": "Scientific Software Developer Intern Co-op",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1785740066,
+        "date_posted": 1785737948,
+        "url": "https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Albuquerque, NM",
+                "normalized": {
+                    "city": "Albuquerque",
+                    "region": "New Mexico",
+                    "region_code": "NM",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
         "category": "AI/ML/Data",
         "company_name": "TikTok",
         "id": "a0f6cef3-bbc6-4223-9b6a-33ff06368b58",
@@ -15207,38 +15106,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "category": "Product",
-        "company_name": "OpusClip",
-        "id": "bbf77bc1-a60b-4e9b-94f4-e788816c9c46",
-        "title": "AI Product Management Intern",
-        "active": true,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1786411981,
-        "date_posted": 1786411846,
-        "url": "https://jobs.ashbyhq.com/opusclip/501d374d-7d4f-4889-bc53-0a1fd16253ea/application?embed=true",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mountain View, CA",
-                "normalized": {
-                    "city": "Mountain View",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Hardware",
@@ -16584,40 +16451,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "Ancestry",
-        "id": "ee03f6e5-4ee4-4045-9664-e38ffc7617bd",
-        "title": "Software Engineer Co-op - Observability",
-        "active": true,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1787781069,
-        "date_posted": 1787702400,
-        "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Software-Engineer---Observability--Co-op_R003434",
-        "locations": [
-            "Remote in USA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in USA",
-                "normalized": {
-                    "city": "Remote In Usa",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "Ambarella",
         "id": "c9f13018-0f28-472d-a355-1d35416d8429",
@@ -16928,42 +16761,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Tencent",
-        "id": "275b40b6-35f1-4ef6-9c1b-741a35b72c1f",
-        "title": "Multimodal Algorithm Researcher Intern - Omni-Modal",
-        "active": true,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1787822869,
-        "date_posted": 1781361445,
-        "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-intern-Omni-Modal---_R106650-2",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Palo Alto, CA",
-                "normalized": {
-                    "city": "Palo Alto",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
     },
     {
         "category": "Hardware",
@@ -21218,41 +21015,6 @@
     },
     {
         "category": "Hardware",
-        "company_name": "Avnan",
-        "id": "eec7def1-2dd9-4afc-b912-c52ea1034c4c",
-        "title": "Electronics Engineering Technologist Co-op",
-        "active": true,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1795173888,
-        "date_posted": 1795173683,
-        "url": "https://avnan.bamboohr.com/careers/125/",
-        "locations": [
-            "Mississauga, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mississauga, ON, Canada",
-                "normalized": {
-                    "city": "Mississauga",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "category": "Hardware",
         "company_name": "AON3D",
         "id": "36697ae4-2c1a-4649-82f5-c13159e97aad",
         "title": "Software Developer Intern",
@@ -21810,38 +21572,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Hammond Power Solutions",
-        "id": "e3220795-c4b8-473b-a004-32305ccd99f4",
-        "title": "HRIS & Data Analytics Co-op",
-        "active": true,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1796398255,
-        "date_posted": 1796398119,
-        "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
-        "locations": [
-            "Guelph, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Guelph, ON, Canada",
-                "normalized": {
-                    "city": "Guelph",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Software",
         "company_name": "Amazon",
         "id": "cd9782c0-19ba-4429-baa8-85a47ec46223",
@@ -22112,38 +21842,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Hammond Power Solutions",
-        "id": "2f3d6073-f309-4fdb-9856-2d6401ad7f2c",
-        "title": "Software Developer – AI Co-op",
-        "active": true,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1796428311,
-        "date_posted": 1796428252,
-        "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
-        "locations": [
-            "Guelph, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Guelph, ON, Canada",
-                "normalized": {
-                    "city": "Guelph",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Hardware",
@@ -23899,6 +23597,175 @@
         ]
     },
     {
+        "category": "AI/ML/Data",
+        "company_name": "Techo-Bloc",
+        "id": "27dc29bf-351a-49fc-8501-50357483955f",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797966953,
+        "date_posted": 1797953511,
+        "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168556881",
+        "locations": [
+            "Saint-Hubert, Longueuil, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Saint-Hubert, Longueuil, QC, Canada",
+                "normalized": {
+                    "city": "Saint-hubert",
+                    "region": "Longueuil",
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Techo-Bloc",
+        "id": "0d012835-39cd-4fc3-a7d4-075718e1c64d",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797966915,
+        "date_posted": 1797953430,
+        "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
+        "locations": [
+            "Saint-Hubert, Longueuil, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Saint-Hubert, Longueuil, QC, Canada",
+                "normalized": {
+                    "city": "Saint-hubert",
+                    "region": "Longueuil",
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Hadean",
+        "id": "ddd38f8e-afa0-4932-9a7c-7c82a2995e89",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797969619,
+        "date_posted": 1793727259,
+        "url": "https://hadean.teamtailor.com/jobs/8660838-software-engineer-intern-2027-start-london?ats=teamtailor",
+        "locations": [
+            "London, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "London, UK",
+                "normalized": {
+                    "city": "London",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Tapestry",
+        "id": "2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264",
+        "title": "Software Engineer Intern - Backend",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797981505,
+        "date_posted": 1797976675,
+        "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Encepta",
+        "id": "e1da9810-5117-41b1-81bf-dd2f0e047f7e",
+        "title": "Software Developer Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797980905,
+        "date_posted": 1797980691,
+        "url": "https://encepta.bamboohr.com/careers/189/",
+        "locations": [
+            "Burnaby, BC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Burnaby, BC, Canada",
+                "normalized": {
+                    "city": "Burnaby",
+                    "region": "British Columbia",
+                    "region_code": "BC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
         "category": "Software",
         "company_name": "Heliux",
         "id": "5410157c-2206-4b07-8f6c-ef7f52129039",
@@ -25614,6 +25481,41 @@
         ]
     },
     {
+        "category": "Product",
+        "company_name": "Signify",
+        "id": "ead75aa9-984d-4541-9ae4-b274528493c0",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1793313235,
+        "date_posted": 1793232000,
+        "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Peachtree-City/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366870",
+        "locations": [
+            "Peachtree City, GA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Peachtree City, GA",
+                "normalized": {
+                    "city": "Peachtree City",
+                    "region": "Georgia",
+                    "region_code": "GA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
         "category": "Software",
         "company_name": "Elucid",
         "id": "663a7c79-649c-400d-b91b-5c791e4bae7e",
@@ -26088,69 +25990,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "SharkNinja",
-        "id": "2db81630-834e-4417-80c9-b873195cb9e0",
-        "title": "Applied AI & Analytics Co-op",
-        "active": true,
-        "terms": [
-            "Spring 2027"
-        ],
-        "date_updated": 1794007739,
-        "date_posted": 1793996661,
-        "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006",
-        "locations": [
-            "Miami, FL",
-            "Needham, MA",
-            "NYC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Miami, FL",
-                "normalized": {
-                    "city": "Miami",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Needham, MA",
-                "normalized": {
-                    "city": "Needham",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "NYC",
-                "normalized": {
-                    "city": "New York",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     },
     {
         "category": "AI/ML/Data",
@@ -28657,6 +28496,75 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "National Laboratory of the Rockies",
+        "id": "d5f30220-b304-4b9f-9abf-1eb6b6a41770",
+        "title": "Graduate Intern: Quantum Computing Emulation for Optimization",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797967117,
+        "date_posted": 1797897600,
+        "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727",
+        "locations": [
+            "Golden, CO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Golden, CO",
+                "normalized": {
+                    "city": "Golden",
+                    "region": "Colorado",
+                    "region_code": "CO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Kepler Communications",
+        "id": "300e0479-d9e4-4c27-b902-647afef87bfd",
+        "title": "Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797982402,
+        "date_posted": 1797982298,
+        "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Toronto, ON, Canada",
+                "normalized": {
+                    "city": "Toronto",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
         ]
     },
     {
@@ -35452,41 +35360,6 @@
         ]
     },
     {
-        "category": "Product",
-        "company_name": "Vertiv",
-        "id": "a042d610-957b-4d5c-a233-944efa6819fc",
-        "title": "Product Management Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1786565881,
-        "date_posted": 1786565879,
-        "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278958",
-        "locations": [
-            "Delaware, OH"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Delaware, OH",
-                "normalized": {
-                    "city": "Delaware",
-                    "region": "Ohio",
-                    "region_code": "OH",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "MBA"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "ByteDance",
         "id": "aa733ff3-312d-4f91-935f-9b74817edc2b",
@@ -40417,40 +40290,6 @@
     {
         "category": "Hardware",
         "company_name": "Oshkosh",
-        "id": "efda5b68-f0b9-4264-a302-c0a1b654d7ec",
-        "title": "Software Engineer Intern - Software - Summer 2027",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788209109,
-        "date_posted": 1788134400,
-        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Dodge-Center-Minnesota-United-States/Engineer-Intern---Software--Summer-2026-_R49786",
-        "locations": [
-            "Dodge Center, MN"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Dodge Center, MN",
-                "normalized": {
-                    "city": "Dodge Center",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Oshkosh",
         "id": "4a0cb814-9358-46dd-974c-fde043c3e08f",
         "title": "Telematics Intern",
         "active": true,
@@ -41045,40 +40884,6 @@
         ],
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Textron",
-        "id": "974d081a-6d17-4aab-a42a-e9b35cafde7d",
-        "title": "Software Engineer Intern - Electronic Systems",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788255833,
-        "date_posted": 1788255604,
-        "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342688",
-        "locations": [
-            "Hunt Valley, Cockeysville, MD"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Hunt Valley, Cockeysville, MD",
-                "normalized": {
-                    "city": "Hunt Valley",
-                    "region": "Cockeysville",
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -42186,251 +41991,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "AeroVironment",
-        "id": "a2379b29-b59b-4caf-b306-c75979e0bc9e",
-        "title": "Embedded Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788310504,
-        "date_posted": 1788220800,
-        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8388",
-        "locations": [
-            "Dayton, OH",
-            "Annapolis Junction, MD",
-            "Pottstown, PA",
-            "Albuquerque, NM",
-            "Sunrise, FL",
-            "Arlington County, Arlington, VA",
-            "Melbourne, FL",
-            "Petaluma, CA",
-            "Centreville, VA",
-            "Lawrence, KS",
-            "Minneapolis, MN",
-            "San Luis Obispo, CA",
-            "Huntsville, AL",
-            "San Diego, CA",
-            "Moorpark, CA",
-            "Simi Valley, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Dayton, OH",
-                "normalized": {
-                    "city": "Dayton",
-                    "region": "Ohio",
-                    "region_code": "OH",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Annapolis Junction, MD",
-                "normalized": {
-                    "city": "Annapolis Junction",
-                    "region": "Maryland",
-                    "region_code": "MD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Pottstown, PA",
-                "normalized": {
-                    "city": "Pottstown",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Albuquerque, NM",
-                "normalized": {
-                    "city": "Albuquerque",
-                    "region": "New Mexico",
-                    "region_code": "NM",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Sunrise, FL",
-                "normalized": {
-                    "city": "Sunrise",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Arlington County, Arlington, VA",
-                "normalized": {
-                    "city": "Arlington County",
-                    "region": "Arlington",
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Melbourne, FL",
-                "normalized": {
-                    "city": "Melbourne",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Petaluma, CA",
-                "normalized": {
-                    "city": "Petaluma",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Centreville, VA",
-                "normalized": {
-                    "city": "Centreville",
-                    "region": "Virginia",
-                    "region_code": "VA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Lawrence, KS",
-                "normalized": {
-                    "city": "Lawrence",
-                    "region": "Kansas",
-                    "region_code": "KS",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Minneapolis, MN",
-                "normalized": {
-                    "city": "Minneapolis",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "San Luis Obispo, CA",
-                "normalized": {
-                    "city": "San Luis Obispo",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Huntsville, AL",
-                "normalized": {
-                    "city": "Huntsville",
-                    "region": "Alabama",
-                    "region_code": "AL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "San Diego, CA",
-                "normalized": {
-                    "city": "San Diego",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Moorpark, CA",
-                "normalized": {
-                    "city": "Moorpark",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Simi Valley, CA",
-                "normalized": {
-                    "city": "Simi Valley",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "AeroVironment",
         "id": "34237b64-67e9-4cd9-be04-b033bc4dfe90",
@@ -42476,223 +42036,6 @@
         ],
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "AeroVironment",
-        "id": "e23b6362-0fdf-49d6-ac3b-1c51d3febced",
-        "title": "Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788310501,
-        "date_posted": 1788220800,
-        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611",
-        "locations": [
-            "Germantown, MD",
-            "Annapolis Junction, MD",
-            "Pottstown, PA",
-            "Albuquerque, NM",
-            "Sunrise, FL",
-            "Arlington County, Arlington, VA",
-            "Melbourne, FL",
-            "Petaluma, CA",
-            "Minneapolis, MN",
-            "San Luis Obispo, CA",
-            "Huntsville, AL",
-            "San Diego, CA",
-            "Moorpark, CA",
-            "Simi Valley, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Germantown, MD",
-                "normalized": {
-                    "city": "Germantown",
-                    "region": "Maryland",
-                    "region_code": "MD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Annapolis Junction, MD",
-                "normalized": {
-                    "city": "Annapolis Junction",
-                    "region": "Maryland",
-                    "region_code": "MD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Pottstown, PA",
-                "normalized": {
-                    "city": "Pottstown",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Albuquerque, NM",
-                "normalized": {
-                    "city": "Albuquerque",
-                    "region": "New Mexico",
-                    "region_code": "NM",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Sunrise, FL",
-                "normalized": {
-                    "city": "Sunrise",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Arlington County, Arlington, VA",
-                "normalized": {
-                    "city": "Arlington County",
-                    "region": "Arlington",
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Melbourne, FL",
-                "normalized": {
-                    "city": "Melbourne",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Petaluma, CA",
-                "normalized": {
-                    "city": "Petaluma",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Minneapolis, MN",
-                "normalized": {
-                    "city": "Minneapolis",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "San Luis Obispo, CA",
-                "normalized": {
-                    "city": "San Luis Obispo",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Huntsville, AL",
-                "normalized": {
-                    "city": "Huntsville",
-                    "region": "Alabama",
-                    "region_code": "AL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "San Diego, CA",
-                "normalized": {
-                    "city": "San Diego",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Moorpark, CA",
-                "normalized": {
-                    "city": "Moorpark",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Simi Valley, CA",
-                "normalized": {
-                    "city": "Simi Valley",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -43287,6 +42630,40 @@
         ]
     },
     {
+        "category": "AI/ML/Data",
+        "company_name": "HD Supply",
+        "id": "09cac698-c1c9-40d2-92e8-212671869939",
+        "title": "Artificial Intelligence and Data Science Intern - Artificial Intelligence & Data Science",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1788414139,
+        "date_posted": 1788307200,
+        "url": "https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Atlanta, GA",
+                "normalized": {
+                    "city": "Atlanta",
+                    "region": "Georgia",
+                    "region_code": "GA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
         "category": "Hardware",
         "company_name": "Shure",
         "id": "91f46027-6c08-4064-9937-98cf71114dfd",
@@ -43515,6 +42892,40 @@
                     "city": "Jersey City",
                     "region": "New Jersey",
                     "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Axon",
+        "id": "2fe280fe-5031-4477-ba75-3261ae5e81fe",
+        "title": "2027 US Electrical Engineering Internship",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1787790078,
+        "date_posted": 1786141804,
+        "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837252003",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Scottsdale, AZ",
+                "normalized": {
+                    "city": "Scottsdale",
+                    "region": "Arizona",
+                    "region_code": "AZ",
                     "country": "United States",
                     "country_code": "US"
                 },
@@ -44849,192 +44260,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "CIBC",
-        "id": "5824240e-2adc-4a7c-9e37-ff62114f248e",
-        "title": "Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788560204,
-        "date_posted": 1788480000,
-        "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Chicago, IL",
-                "normalized": {
-                    "city": "Chicago",
-                    "region": "Illinois",
-                    "region_code": "IL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Marvell",
-        "id": "4d5f11db-f4d3-45a0-aaa1-9a429091be83",
-        "title": "Design for Test Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788559945,
-        "date_posted": 1788480000,
-        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511-1",
-        "locations": [
-            "Morrisville, NC",
-            "Santa Clara, CA",
-            "Boise, ID",
-            "Westborough, MA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Morrisville, NC",
-                "normalized": {
-                    "city": "Morrisville",
-                    "region": "North Carolina",
-                    "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Santa Clara, CA",
-                "normalized": {
-                    "city": "Santa Clara",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Boise, ID",
-                "normalized": {
-                    "city": "Boise",
-                    "region": "Idaho",
-                    "region_code": "ID",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Westborough, MA",
-                "normalized": {
-                    "city": "Westborough",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Marvell",
-        "id": "aeaa549f-9971-4a44-87a4-e897549cde00",
-        "title": "Design for Test Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1788559943,
-        "date_posted": 1788480000,
-        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511",
-        "locations": [
-            "Morrisville, NC",
-            "Santa Clara, CA",
-            "Boise, ID",
-            "Westborough, MA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Morrisville, NC",
-                "normalized": {
-                    "city": "Morrisville",
-                    "region": "North Carolina",
-                    "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Santa Clara, CA",
-                "normalized": {
-                    "city": "Santa Clara",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Boise, ID",
-                "normalized": {
-                    "city": "Boise",
-                    "region": "Idaho",
-                    "region_code": "ID",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Westborough, MA",
-                "normalized": {
-                    "city": "Westborough",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -48241,40 +47466,6 @@
         "degrees": [
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "TTP",
-        "id": "e813b95f-a978-4386-adfb-a10dfb72b6c5",
-        "title": "Software Engineering Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1789164792,
-        "date_posted": 1789164353,
-        "url": "https://jobs.smartrecruiters.com/TTP1/744000149038758",
-        "locations": [
-            "Melbourn, Royston, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Melbourn, Royston, UK",
-                "normalized": {
-                    "city": "Melbourn",
-                    "region": "Royston",
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -51636,6 +50827,41 @@
         ]
     },
     {
+        "category": "Software",
+        "company_name": "General Dynamics Information Technology",
+        "id": "3b8a1e9c-95f0-48a6-9240-24d3f59f6835",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1789482227,
+        "date_posted": 1789430400,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Falls Church, VA",
+                "normalized": {
+                    "city": "Falls Church",
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
         "category": "AI/ML/Data",
         "company_name": "QTS",
         "id": "bb1a4a31-3d4f-474b-8718-fca0e46439d1",
@@ -54140,6 +53366,41 @@
     },
     {
         "category": "AI/ML/Data",
+        "company_name": "AeroVironment",
+        "id": "bb8a4664-4f0f-425c-bdb0-8c200228a024",
+        "title": "Autonomy & Robotics Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1790031181,
+        "date_posted": 1789948800,
+        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551",
+        "locations": [
+            "Moorpark, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Moorpark, CA",
+                "normalized": {
+                    "city": "Moorpark",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
         "company_name": "Koch Industries",
         "id": "11d3d160-862a-4d48-9f6c-fc735d0c1383",
         "title": "Business Analytics & Insights Intern",
@@ -56149,40 +55410,6 @@
         ],
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Thrivent",
-        "id": "7a4c54a2-858e-4678-90f3-93bba7644c52",
-        "title": "Application Engineer Intern - Investments",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1790662608,
-        "date_posted": 1790640000,
-        "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Mpls-Investments-Office/IT-Application-Engineer-Intern--Investments---Summer-2027_REQ-48511-2",
-        "locations": [
-            "Minneapolis, MN"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Minneapolis, MN",
-                "normalized": {
-                    "city": "Minneapolis",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -60443,40 +59670,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "Lowe's",
-        "id": "6ef197b4-1ae6-4a42-a81e-80e6283959fd",
-        "title": "PRO Services Reporting Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1791471121,
-        "date_posted": 1791417600,
-        "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/PRO-Services-Reporting-Intern---Undergrad-Internship---Summer-2027-_JR-02672698",
-        "locations": [
-            "Mooresville, NC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mooresville, NC",
-                "normalized": {
-                    "city": "Mooresville",
-                    "region": "North Carolina",
-                    "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "AeroVironment",
         "id": "0aeaa670-e813-4bd1-b899-2cd869baf62a",
         "title": "Autonomy & Robotics Engineer Intern",
@@ -61735,40 +60928,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Scout Clean Energy",
-        "id": "c63a51bb-9db9-4bab-91a4-279cec884af5",
-        "title": "Geospatial Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1791844662,
-        "date_posted": 1791843783,
-        "url": "https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply",
-        "locations": [
-            "Boulder, CO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Boulder, CO",
-                "normalized": {
-                    "city": "Boulder",
-                    "region": "Colorado",
-                    "region_code": "CO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -64025,38 +63184,37 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Hilb Group",
-        "id": "59893888-211a-4a3c-9b02-8095e93f2051",
-        "title": "Benefits Analytics Intern",
+        "category": "Software",
+        "company_name": "Electronic Arts",
+        "id": "e77870f3-55c7-4d18-8364-57029d5adc18",
+        "title": "Software Engineer Tools Intern",
         "active": true,
         "terms": [
             "Summer 2027"
         ],
-        "date_updated": 1792159922,
-        "date_posted": 1792108800,
-        "url": "https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866",
+        "date_updated": 1792159954,
+        "date_posted": 1792159776,
+        "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern-Tools/216192",
         "locations": [
-            "Hunt Valley, Cockeysville, MD"
+            "Birmingham, UK"
         ],
         "normalized_locations": [
             {
-                "raw": "Hunt Valley, Cockeysville, MD",
+                "raw": "Birmingham, UK",
                 "normalized": {
-                    "city": "Hunt Valley",
-                    "region": "Cockeysville",
+                    "city": "Birmingham",
+                    "region": null,
                     "region_code": null,
-                    "country": null,
-                    "country_code": null
+                    "country": "United Kingdom",
+                    "country_code": "GB"
                 },
                 "type": "onsite",
                 "unresolved": false,
-                "confidence": 0.7
+                "confidence": 1.0
             }
         ],
         "degrees": [
-            "Bachelor's",
-            "Master's"
+            "Bachelor's"
         ]
     },
     {
@@ -67698,40 +66856,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Watts Water",
-        "id": "724cfd0a-0c28-4024-afca-e16e48afad7b",
-        "title": "Strategic Marketing Intern - Analytics & Segmentation",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1792761663,
-        "date_posted": 1789084800,
-        "url": "https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533",
-        "locations": [
-            "North Andover, MA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "North Andover, MA",
-                "normalized": {
-                    "city": "North Andover",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Software",
         "company_name": "Macy's",
         "id": "2d1205f2-cb07-4355-a160-2ae1b57ed991",
@@ -67796,40 +66920,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "HP Inc.",
-        "id": "1d4ee67a-8393-4129-a473-660742fc87d8",
-        "title": "Business Analyst Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1792763704,
-        "date_posted": 1790121600,
-        "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Business-Analyst-Intern_UNI4893-1",
-        "locations": [
-            "Reading, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Reading, UK",
-                "normalized": {
-                    "city": "Reading",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -68627,38 +67717,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Highmark Health",
-        "id": "f096f832-5a90-40c5-b282-60a82886331e",
-        "title": "Enterprise Data Governance Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1793053525,
-        "date_posted": 1792972800,
-        "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807",
-        "locations": [
-            "Pittsburgh, PA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Pittsburgh, PA",
-                "normalized": {
-                    "city": "Pittsburgh",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "AI/ML/Data",
@@ -79741,41 +78799,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "MSA Safety",
-        "id": "85631f1b-1a7f-4670-845b-9834b9116159",
-        "title": "Electrical Engineering Technology Intern Co-op",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1794439103,
-        "date_posted": 1794411060,
-        "url": "https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us",
-        "locations": [
-            "Cranberry Township, PA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Cranberry Township, PA",
-                "normalized": {
-                    "city": "Cranberry Township",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Woolpert",
         "id": "e719ef8c-20ed-4bd7-94ce-b443ac1e87a2",
@@ -83638,38 +82661,6 @@
     },
     {
         "category": "Hardware",
-        "company_name": "MSA Safety",
-        "id": "6b257bab-c647-4853-8aa3-4ad9634b67fc",
-        "title": "Electrical Engineering Intern/Co-op",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1795101180,
-        "date_posted": 1795098000,
-        "url": "https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us",
-        "locations": [
-            "Cranberry Township, PA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Cranberry Township, PA",
-                "normalized": {
-                    "city": "Cranberry Township",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Hardware",
         "company_name": "Lucid Motors",
         "id": "bfc7b38a-bae3-4573-8b03-da5a8bbff0de",
         "title": "Embedded Software Intern",
@@ -85346,40 +84337,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Quant",
-        "company_name": "Southwest Power Pool",
-        "id": "c214eb0d-a3e3-4af6-b809-0d880bfa49e4",
-        "title": "Market Monitoring Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1795217096,
-        "date_posted": 1795216930,
-        "url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d",
-        "locations": [
-            "Little Rock, AR"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Little Rock, AR",
-                "normalized": {
-                    "city": "Little Rock",
-                    "region": "Arkansas",
-                    "region_code": "AR",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -90809,41 +89766,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "Regeneron Pharmaceuticals",
-        "id": "59d16e1b-0972-44ba-b163-be8ba9fa1d6a",
-        "title": "Workplace Strategy & Planning Analytics Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1795830914,
-        "date_posted": 1794787200,
-        "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1",
-        "locations": [
-            "Tarrytown, NY"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Tarrytown, NY",
-                "normalized": {
-                    "city": "Tarrytown",
-                    "region": "New York",
-                    "region_code": "NY",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "Revelyst",
         "id": "3e9b2a81-413f-4cc9-b90a-d168defc1a39",
         "title": "IT AI Process Innovation Intern - Business Intelligence",
@@ -92744,6 +91666,40 @@
                     "city": "Montgomery",
                     "region": "Alabama",
                     "region_code": "AL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Signet Jewelers",
+        "id": "423e873b-759f-43e5-a329-b9daf5763c5c",
+        "title": "Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796082488,
+        "date_posted": 1795996800,
+        "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Dallas, TX",
+                "normalized": {
+                    "city": "Dallas",
+                    "region": "Texas",
+                    "region_code": "TX",
                     "country": "United States",
                     "country_code": "US"
                 },
@@ -98732,38 +97688,6 @@
     {
         "category": "Software",
         "company_name": "TerraPower",
-        "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
-        "title": "AI Developer Intern - Finance",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1796428814,
-        "date_posted": 1796420948,
-        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-        "locations": [
-            "Bellevue, WA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Bellevue, WA",
-                "normalized": {
-                    "city": "Bellevue",
-                    "region": "Washington",
-                    "region_code": "WA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "TerraPower",
         "id": "06de1bf6-78c0-46b5-9402-d1729c994fa2",
         "title": "Digital Twin Developer Intern",
         "active": true,
@@ -99584,41 +98508,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "Solventum",
-        "id": "d399c341-4a3c-4c0f-96e3-69859255bb3e",
-        "title": "Data Science Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1796628241,
-        "date_posted": 1796515200,
-        "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
-        "locations": [
-            "Eagan, MN"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Eagan, MN",
-                "normalized": {
-                    "city": "Eagan",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "RTX",
         "id": "7dc4ec01-5082-4ac8-a68a-fe8400ca9bae",
         "title": "Statistics & Data Analytics Intern",
@@ -100216,41 +99105,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Intuitive Surgical",
-        "id": "fae94d30-b7ab-4cfa-8d3d-c4bf40d0ad55",
-        "title": "Computer Vision Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1796684713,
-        "date_posted": 1796672594,
-        "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Sunnyvale, CA",
-                "normalized": {
-                    "city": "Sunnyvale",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
     },
     {
         "category": "Software",
@@ -102098,6 +100952,40 @@
         ]
     },
     {
+        "category": "Software",
+        "company_name": "Synopsys",
+        "id": "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
+        "title": "DME Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796773530,
+        "date_posted": 1796773324,
+        "url": "https://synopsys.avature.net/careers/JobDetail/19985",
+        "locations": [
+            "Exton, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Exton, PA",
+                "normalized": {
+                    "city": "Exton",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
         "category": "Hardware",
         "company_name": "Tesla",
         "id": "9cd5dc2b-5de0-44e7-b252-48aeb2deabb2",
@@ -103621,76 +102509,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "Renesas Electronics",
-        "id": "b6e0a35c-d777-4e22-8f5f-3dad52729f18",
-        "title": "Reliability Stress Lab Engineering Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1796859543,
-        "date_posted": 1796847819,
-        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
-        "locations": [
-            "Palm Bay, FL"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Palm Bay, FL",
-                "normalized": {
-                    "city": "Palm Bay",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Renesas Electronics",
-        "id": "889c7ca1-a7ab-42f9-a788-4731571ff285",
-        "title": "Failure Analysis Engineering Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1796859543,
-        "date_posted": 1796846711,
-        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909",
-        "locations": [
-            "Palm Bay, FL"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Palm Bay, FL",
-                "normalized": {
-                    "city": "Palm Bay",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Keysight Technologies",
         "id": "52f72a48-3ed6-45c7-8159-03f48bdb619c",
@@ -104340,40 +103158,6 @@
         ],
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Walmart",
-        "id": "a8bf103a-59db-46dd-90f4-bc7bbc2686d2",
-        "title": "Corporate Intern: APD Automation Engineer",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1796918915,
-        "date_posted": 1796860800,
-        "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Bentonville, AR",
-                "normalized": {
-                    "city": "Bentonville",
-                    "region": "Arkansas",
-                    "region_code": "AR",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's"
         ]
     },
     {
@@ -106675,41 +105459,6 @@
         ],
         "degrees": [
             "PhD"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Genentech",
-        "id": "e4f884a6-b679-43b9-8afc-670a2c8ad37c",
-        "title": "Technical Development Intern - Pharma - Engineering and Computer Science Focus",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797031481,
-        "date_posted": 1796947200,
-        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522",
-        "locations": [
-            "South SF"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "South SF",
-                "normalized": {
-                    "city": "South Sf",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -109029,70 +107778,6 @@
             "Master's",
             "PhD"
         ]
-    },
-    {
-        "category": "Software",
-        "company_name": "T-Mobile",
-        "id": "d5c81d8b-c787-44ed-a284-c277e61a29ab",
-        "title": "AI Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797264560,
-        "date_posted": 1797206400,
-        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
-        "locations": [
-            "Bellevue, WA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Bellevue, WA",
-                "normalized": {
-                    "city": "Bellevue",
-                    "region": "Washington",
-                    "region_code": "WA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "T-Mobile",
-        "id": "94a953c3-a4e1-41c6-99fa-9281fa6b932f",
-        "title": "AI Engineering Intern - IntentCX AI Agents Team",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797264559,
-        "date_posted": 1797206400,
-        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639",
-        "locations": [
-            "Bellevue, WA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Bellevue, WA",
-                "normalized": {
-                    "city": "Bellevue",
-                    "region": "Washington",
-                    "region_code": "WA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Software",
@@ -112345,38 +111030,6 @@
     },
     {
         "category": "Software",
-        "company_name": "CACI",
-        "id": "7da58a7a-c917-40b7-8ace-58c86f1c5a19",
-        "title": "Software Development/Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797347164,
-        "date_posted": 1797292800,
-        "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
-        "locations": [
-            "Remote in USA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in USA",
-                "normalized": {
-                    "city": "Remote In Usa",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Software",
         "company_name": "Mackenzie Investments",
         "id": "1dec050c-73b4-4cb1-bdb1-d8f939eca3ae",
         "title": "Investment Management Intern - AI Fixed Income",
@@ -113082,6 +111735,41 @@
             }
         ],
         "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Information Technology",
+        "id": "bd6ec78b-2eac-4b39-9630-8f19dde11f7b",
+        "title": "Technical Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797364823,
+        "date_posted": 1797292800,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Falls Church, VA",
+                "normalized": {
+                    "city": "Falls Church",
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     },
     {
         "category": "Software",
@@ -118727,41 +117415,6 @@
     },
     {
         "category": "Software",
-        "company_name": "RTX",
-        "id": "a026ff30-a5ad-47ea-af68-2534019944e3",
-        "title": "Networking and Machine Learning Research Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797535261,
-        "date_posted": 1797465600,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
-        "locations": [
-            "Cambridge, MA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Cambridge, MA",
-                "normalized": {
-                    "city": "Cambridge",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "Software",
         "company_name": "Synopsys",
         "id": "204cb0ef-b094-4626-9947-3073769eb116",
         "title": "Simulation and Analysis Design Intern",
@@ -120948,41 +119601,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "PODS",
-        "id": "ab8ca9fd-72c4-49c4-a7a7-ba613d25b7f4",
-        "title": "Marketing Analytics/Business Intelligence Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797607842,
-        "date_posted": 1797607734,
-        "url": "https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a",
-        "locations": [
-            "Clearwater, FL"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Clearwater, FL",
-                "normalized": {
-                    "city": "Clearwater",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "Boston Dynamics",
         "id": "d64c7214-941a-40e9-b008-f75b9cc41364",
         "title": "Software Intern - Multiple Teams",
@@ -121115,6 +119733,42 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Biogen",
+        "id": "e5217e17-90e2-41dc-82d1-4ece15675868",
+        "title": "Real World Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797622040,
+        "date_posted": 1797552000,
+        "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+        "locations": [
+            "Remote in USA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     },
     {
@@ -125619,41 +124273,6 @@
     },
     {
         "category": "Software",
-        "company_name": "ManTech",
-        "id": "2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
-        "title": "C/C++ Developer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1797896393,
-        "date_posted": 1797896296,
-        "url": "https://mantech.avature.net/en_US/careers/JobDetail/67703",
-        "locations": [
-            "Lexington Park, MD"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Lexington Park, MD",
-                "normalized": {
-                    "city": "Lexington Park",
-                    "region": "Maryland",
-                    "region_code": "MD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "Software",
         "company_name": "Bessemer Trust",
         "id": "7892f7af-6ba3-4020-966b-f205da662447",
         "title": "Software Engineer Intern",
@@ -126920,6 +125539,1757 @@
                     "region_code": null,
                     "country": "Canada",
                     "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "2236a46e-85d3-4e14-9858-a09c48d22a69",
+        "title": "Research Intern - High-Voltage Conditioning & Testing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797932881,
+        "date_posted": 1796083200,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Milpitas, CA",
+                "normalized": {
+                    "city": "Milpitas",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Element Biosciences",
+        "id": "c25d28e1-efc5-48f1-a32a-2301221e190c",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797935762,
+        "date_posted": 1797602279,
+        "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Diego, CA",
+                "normalized": {
+                    "city": "San Diego",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Wawa",
+        "id": "924f239e-146a-437f-9fcc-d80a84a03c7e",
+        "title": "Business Insights and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797941355,
+        "date_posted": 1795826809,
+        "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
+        "locations": [
+            "Media, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Media, PA",
+                "normalized": {
+                    "city": "Media",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "aeb278db-c03d-4278-ac94-31ab8c662a7d",
+        "title": "Research Intern - High-Voltage Conditioning & Testing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797948182,
+        "date_posted": 1796083200,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Milpitas, CA",
+                "normalized": {
+                    "city": "Milpitas",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "PNC Financial Services",
+        "id": "b6461bf5-c633-4ae8-9f43-d3867628531b",
+        "title": "Technology Undergraduate Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797952360,
+        "date_posted": 1797897600,
+        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1",
+        "locations": [
+            "Cleveland, OH",
+            "Birmingham, AL",
+            "Dallas, TX",
+            "Pittsburgh, PA",
+            "Phoenix, AZ",
+            "Denver, CO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Cleveland, OH",
+                "normalized": {
+                    "city": "Cleveland",
+                    "region": "Ohio",
+                    "region_code": "OH",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Birmingham, AL",
+                "normalized": {
+                    "city": "Birmingham",
+                    "region": "Alabama",
+                    "region_code": "AL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Dallas, TX",
+                "normalized": {
+                    "city": "Dallas",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Pittsburgh, PA",
+                "normalized": {
+                    "city": "Pittsburgh",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Phoenix, AZ",
+                "normalized": {
+                    "city": "Phoenix",
+                    "region": "Arizona",
+                    "region_code": "AZ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Denver, CO",
+                "normalized": {
+                    "city": "Denver",
+                    "region": "Colorado",
+                    "region_code": "CO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Centrica",
+        "id": "3f2b0929-75b8-4db4-8cba-b7d901cc988e",
+        "title": "Commercial Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797953619,
+        "date_posted": 1797897600,
+        "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
+        "locations": [
+            "United Kingdom"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "United Kingdom",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Centrica",
+        "id": "7fbc30ef-6e06-4f82-8dcd-4f72cadc655b",
+        "title": "Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797953619,
+        "date_posted": 1797897600,
+        "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
+        "locations": [
+            "Reading, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Reading, UK",
+                "normalized": {
+                    "city": "Reading",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Genentech",
+        "id": "cbcf3241-1e3a-4183-a257-b3dc437e9d00",
+        "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797966741,
+        "date_posted": 1797897600,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
+        "locations": [
+            "South SF"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "South SF",
+                "normalized": {
+                    "city": "South Sf",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Illinois Tool Works",
+        "id": "89284ad4-64a5-4511-8de6-b7f81fabba79",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797966762,
+        "date_posted": 1797966686,
+        "url": "https://careers.itw.com/global/en/job/JR11781",
+        "locations": [
+            "Florida"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Florida",
+                "normalized": {
+                    "city": null,
+                    "region": "Florida",
+                    "region_code": "FL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Phoenix Contact",
+        "id": "2eb3705f-a33e-4d5b-878b-0b1bd882c4bc",
+        "title": "Business Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797966366,
+        "date_posted": 1797958559,
+        "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
+        "locations": [
+            "Harrisburg, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Harrisburg, PA",
+                "normalized": {
+                    "city": "Harrisburg",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Roche",
+        "id": "78fb45a7-77bb-489d-bec1-0423bd729932",
+        "title": "North America Data Support Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797969294,
+        "date_posted": 1797897600,
+        "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848",
+        "locations": [
+            "Branchburg, NJ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Branchburg, NJ",
+                "normalized": {
+                    "city": "Branchburg",
+                    "region": "New Jersey",
+                    "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "f758614c-4783-462e-8ab8-b2cebc71ab0a",
+        "title": "Financial Crimes Reporting Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797969098,
+        "date_posted": 1797897600,
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Toronto, ON, Canada",
+                "normalized": {
+                    "city": "Toronto",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "74651b20-caaf-4d61-ac8a-71779b880bc4",
+        "title": "Data Analyst Co-op - AI Analytics, Automation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797969089,
+        "date_posted": 1797897600,
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Toronto, ON, Canada",
+                "normalized": {
+                    "city": "Toronto",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Intuitive Surgical",
+        "id": "3b93db6e-bfcc-48bb-8832-2f48df06490b",
+        "title": "Computer Vision Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797968907,
+        "date_posted": 1797956577,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Waymo",
+        "id": "1194b3b5-4292-4617-8107-f1f47667c442",
+        "title": "Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797968748,
+        "date_posted": 1797967598,
+        "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Mountain View, CA",
+                "normalized": {
+                    "city": "Mountain View",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Illinois Tool Works",
+        "id": "c383e0a7-a677-4277-bae2-f8c9e484b5ec",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797968570,
+        "date_posted": 1797897600,
+        "url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781",
+        "locations": [
+            "Pennsylvania",
+            "Delaware",
+            "Washington, DC",
+            "Vermont",
+            "Connecticut",
+            "Florida",
+            "New Hampshire",
+            "South Carolina",
+            "Georgia",
+            "Virginia",
+            "Rhode Island",
+            "NYC",
+            "Maryland",
+            "Massachusetts",
+            "North Carolina",
+            "New Jersey",
+            "Louisiana"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Pennsylvania",
+                "normalized": {
+                    "city": null,
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Delaware",
+                "normalized": {
+                    "city": null,
+                    "region": "Delaware",
+                    "region_code": "DE",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Washington, DC",
+                "normalized": {
+                    "city": "Washington",
+                    "region": "District of Columbia",
+                    "region_code": "DC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Vermont",
+                "normalized": {
+                    "city": null,
+                    "region": "Vermont",
+                    "region_code": "VT",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Connecticut",
+                "normalized": {
+                    "city": null,
+                    "region": "Connecticut",
+                    "region_code": "CT",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Florida",
+                "normalized": {
+                    "city": null,
+                    "region": "Florida",
+                    "region_code": "FL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "New Hampshire",
+                "normalized": {
+                    "city": null,
+                    "region": "New Hampshire",
+                    "region_code": "NH",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "South Carolina",
+                "normalized": {
+                    "city": null,
+                    "region": "South Carolina",
+                    "region_code": "SC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Georgia",
+                "normalized": {
+                    "city": null,
+                    "region": "Georgia",
+                    "region_code": "GA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Virginia",
+                "normalized": {
+                    "city": null,
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Rhode Island",
+                "normalized": {
+                    "city": null,
+                    "region": "Rhode Island",
+                    "region_code": "RI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
+            {
+                "raw": "Maryland",
+                "normalized": {
+                    "city": null,
+                    "region": "Maryland",
+                    "region_code": "MD",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Massachusetts",
+                "normalized": {
+                    "city": null,
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "North Carolina",
+                "normalized": {
+                    "city": null,
+                    "region": "North Carolina",
+                    "region_code": "NC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "New Jersey",
+                "normalized": {
+                    "city": null,
+                    "region": "New Jersey",
+                    "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Louisiana",
+                "normalized": {
+                    "city": null,
+                    "region": "Louisiana",
+                    "region_code": "LA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Sun Life",
+        "id": "e13c2239-4c96-4f09-b4af-26d96b447e88",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797968557,
+        "date_posted": 1797897600,
+        "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Toronto, ON, Canada",
+            "Waterloo, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Montreal, QC, Canada",
+                "normalized": {
+                    "city": "Montréal",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Toronto, ON, Canada",
+                "normalized": {
+                    "city": "Toronto",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Waterloo, ON, Canada",
+                "normalized": {
+                    "city": "Waterloo",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Rally Assets",
+        "id": "efa310c9-f5e3-4e23-ab15-3e031a0fcee5",
+        "title": "Impact Analyst Intern - Two positions available",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797968161,
+        "date_posted": 1797968033,
+        "url": "https://rallyassets.bamboohr.com/careers/77/",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Toronto, ON, Canada",
+                "normalized": {
+                    "city": "Toronto",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "AccuWeather",
+        "id": "a1e9501a-dc7e-4cf2-a7d7-d83fffc44608",
+        "title": "Forecasting Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797968161,
+        "date_posted": 1797967672,
+        "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792",
+        "locations": [
+            "Wichita, KS"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Wichita, KS",
+                "normalized": {
+                    "city": "Wichita",
+                    "region": "Kansas",
+                    "region_code": "KS",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "TD Synnex",
+        "id": "519dc640-aa79-40bf-9493-b8933be99d27",
+        "title": "AI Pioneer Internship",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797967849,
+        "date_posted": 1797897600,
+        "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
+        "locations": [
+            "Greenville, SC",
+            "Gilbert, AZ",
+            "Clearwater, FL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Greenville, SC",
+                "normalized": {
+                    "city": "Greenville",
+                    "region": "South Carolina",
+                    "region_code": "SC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Gilbert, AZ",
+                "normalized": {
+                    "city": "Gilbert",
+                    "region": "Arizona",
+                    "region_code": "AZ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Clearwater, FL",
+                "normalized": {
+                    "city": "Clearwater",
+                    "region": "Florida",
+                    "region_code": "FL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "7c5d0516-df27-483a-982a-8422a2f6f20a",
+        "title": "Technical Marketing Engineer Intern - Physical AI",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797970322,
+        "date_posted": 1797897600,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Santa Clara, CA",
+                "normalized": {
+                    "city": "Santa Clara",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "AeroVironment",
+        "id": "f82a9f29-9d04-4082-8584-c886e1f91265",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797969843,
+        "date_posted": 1797897600,
+        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620",
+        "locations": [
+            "Simi Valley, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Simi Valley, CA",
+                "normalized": {
+                    "city": "Simi Valley",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "AeroVironment",
+        "id": "27490a2c-75f8-4995-a05f-f8fb7ef98e9a",
+        "title": "Software Engineering Intern - Underwater Robotics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797969782,
+        "date_posted": 1797897600,
+        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
+        "locations": [
+            "Pottstown, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Pottstown, PA",
+                "normalized": {
+                    "city": "Pottstown",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Collaborative Robotics",
+        "id": "55155309-f889-4650-a51e-6e4951d361f9",
+        "title": "Robotics Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797969658,
+        "date_posted": 1797897600,
+        "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Santa Clara, CA",
+                "normalized": {
+                    "city": "Santa Clara",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Samsung Research America",
+        "id": "86220783-be21-483f-882a-bd679d3f2528",
+        "title": "SoC Modeling Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981892,
+        "date_posted": 1797980487,
+        "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Mountain View, CA",
+                "normalized": {
+                    "city": "Mountain View",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "CYLNDR Studios",
+        "id": "656714f0-d110-4133-a1f4-b721d30da10e",
+        "title": "Junior Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981340,
+        "date_posted": 1797976162,
+        "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+        "locations": [
+            "Durham, NC",
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Durham, NC",
+                "normalized": {
+                    "city": "Durham",
+                    "region": "North Carolina",
+                    "region_code": "NC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Faith Technologies",
+        "id": "fe0db99d-61fa-402c-8cf8-e0d2df0d44d3",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981142,
+        "date_posted": 1797897600,
+        "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Menasha, WI",
+                "normalized": {
+                    "city": "Menasha",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Faith Technologies",
+        "id": "d436c6e6-d816-44ff-bbdc-3ac270816638",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981141,
+        "date_posted": 1797897600,
+        "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Menasha, WI",
+                "normalized": {
+                    "city": "Menasha",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Tesla",
+        "id": "c2fb55ff-d001-4192-84fd-a1c80a26bfa5",
+        "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981153,
+        "date_posted": 1797981103,
+        "url": "https://www.tesla.com/careers/search/job/293429",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Palo Alto, CA",
+                "normalized": {
+                    "city": "Palo Alto",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "2f738a0e-23c8-4541-b02d-a7e3c225935e",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797980976,
+        "date_posted": 1797897600,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Huntsville, AL",
+                "normalized": {
+                    "city": "Huntsville",
+                    "region": "Alabama",
+                    "region_code": "AL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Crane Co.",
+        "id": "f865983d-c272-4cf2-a8bb-45bb67716c6e",
+        "title": "Operations Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797980766,
+        "date_posted": 1797897600,
+        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198",
+        "locations": [
+            "Lynnwood, WA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Lynnwood, WA",
+                "normalized": {
+                    "city": "Lynnwood",
+                    "region": "Washington",
+                    "region_code": "WA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Port Authority NY NJ",
+        "id": "c52b003a-c9e4-4cae-a7b4-f7392ce90339",
+        "title": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797980766,
+        "date_posted": 1797980702,
+        "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Element Biosciences",
+        "id": "60857604-d7da-41fe-8e35-b3a28deaff9a",
+        "title": "Embedded Systems Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797983853,
+        "date_posted": 1797973284,
+        "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Diego, CA",
+                "normalized": {
+                    "city": "San Diego",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Bloom Energy",
+        "id": "f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
+        "title": "System Test Engineering Software Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797983282,
+        "date_posted": 1797897600,
+        "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Fremont, CA",
+                "normalized": {
+                    "city": "Fremont",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Synopsys",
+        "id": "2e322a6c-537f-4016-9608-459bbd4c7b5b",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797982220,
+        "date_posted": 1797982218,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20168",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Synopsys",
+        "id": "0fd5bfbf-d53e-4873-af7a-7be43d878916",
+        "title": "Agentic AI for Digital Implementation Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797982220,
+        "date_posted": 1797982220,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Infleqtion",
+        "id": "e2813b69-1675-4ff4-b2d0-936fc8f99612",
+        "title": "Quantum Software Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797982259,
+        "date_posted": 1797982070,
+        "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Chicago, IL",
+                "normalized": {
+                    "city": "Chicago",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Chubb",
+        "id": "2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
+        "title": "Summer Intern - Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797984182,
+        "date_posted": 1797984090,
+        "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+        "locations": [
+            "Markham, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Markham, ON, Canada",
+                "normalized": {
+                    "city": "Markham",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Rio Tinto",
+        "id": "7befe349-be7c-4b78-b42d-f6d92a0f8b03",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797984207,
+        "date_posted": 1797897600,
+        "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Labrador City, NL, Canada",
+            "Sept-Iles, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Montreal, QC, Canada",
+                "normalized": {
+                    "city": "Montréal",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Labrador City, NL, Canada",
+                "normalized": {
+                    "city": "Labrador City",
+                    "region": "Newfoundland and Labrador",
+                    "region_code": "NL",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Sept-Iles, QC, Canada",
+                "normalized": {
+                    "city": "Sept-iles",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Sierra Nevada Corporation",
+        "id": "6a77ab97-fc80-4343-a702-94ab9a23dbb4",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797993736,
+        "date_posted": 1797897600,
+        "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
+        "locations": [
+            "Lone Tree, CO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Lone Tree, CO",
+                "normalized": {
+                    "city": "Lone Tree",
+                    "region": "Colorado",
+                    "region_code": "CO",
+                    "country": "United States",
+                    "country_code": "US"
                 },
                 "type": "onsite",
                 "unresolved": false,
@@ -128617,6 +128987,41 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Heron Power",
+        "id": "07331665-4451-4c87-940f-80b663a37460",
+        "title": "Electronics Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2028"
+        ],
+        "date_updated": 1797993197,
+        "date_posted": 1797984000,
+        "url": "http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true",
+        "locations": [
+            "Scotts Valley, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Scotts Valley, CA",
+                "normalized": {
+                    "city": "Scotts Valley",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     },
     {
@@ -132044,236 +132449,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "AeroVironment",
-        "id": "fa72707f-4823-4764-8588-290af3f65bee",
-        "title": "Systems Test Engineer Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1788406926,
-        "date_posted": 1788220800,
-        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Systems-Test-Engineer_8390",
-        "locations": [
-            "Germantown, MD",
-            "Annapolis Junction, MD",
-            "Pottstown, PA",
-            "Albuquerque, NM",
-            "Sunrise, FL",
-            "Arlington County, Arlington, VA",
-            "Melbourne, FL",
-            "Petaluma, CA",
-            "Fairborn, OH",
-            "Minneapolis, MN",
-            "San Luis Obispo, CA",
-            "Herndon, VA",
-            "Huntsville, AL",
-            "Moorpark, CA",
-            "Simi Valley, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Germantown, MD",
-                "normalized": {
-                    "city": "Germantown",
-                    "region": "Maryland",
-                    "region_code": "MD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Annapolis Junction, MD",
-                "normalized": {
-                    "city": "Annapolis Junction",
-                    "region": "Maryland",
-                    "region_code": "MD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Pottstown, PA",
-                "normalized": {
-                    "city": "Pottstown",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Albuquerque, NM",
-                "normalized": {
-                    "city": "Albuquerque",
-                    "region": "New Mexico",
-                    "region_code": "NM",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Sunrise, FL",
-                "normalized": {
-                    "city": "Sunrise",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Arlington County, Arlington, VA",
-                "normalized": {
-                    "city": "Arlington County",
-                    "region": "Arlington",
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Melbourne, FL",
-                "normalized": {
-                    "city": "Melbourne",
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Petaluma, CA",
-                "normalized": {
-                    "city": "Petaluma",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Fairborn, OH",
-                "normalized": {
-                    "city": "Fairborn",
-                    "region": "Ohio",
-                    "region_code": "OH",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Minneapolis, MN",
-                "normalized": {
-                    "city": "Minneapolis",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "San Luis Obispo, CA",
-                "normalized": {
-                    "city": "San Luis Obispo",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Herndon, VA",
-                "normalized": {
-                    "city": "Herndon",
-                    "region": "Virginia",
-                    "region_code": "VA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Huntsville, AL",
-                "normalized": {
-                    "city": "Huntsville",
-                    "region": "Alabama",
-                    "region_code": "AL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Moorpark, CA",
-                "normalized": {
-                    "city": "Moorpark",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Simi Valley, CA",
-                "normalized": {
-                    "city": "Simi Valley",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Software",
         "company_name": "Hermeus",
         "id": "7509a79d-1085-4918-bdcc-6c82b44b486b",
@@ -134351,41 +134526,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Symbotic",
-        "id": "6a8df327-be36-4d08-802c-d5a2793c0b67",
-        "title": "Robot Perception",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1790029624,
-        "date_posted": 1789948800,
-        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
-        "locations": [
-            "Wilmington, MA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Wilmington, MA",
-                "normalized": {
-                    "city": "Wilmington",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
     },
     {
         "category": "Software",
@@ -149849,40 +149989,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "Pattern",
-        "id": "89b3498d-d513-460c-aae2-950c5bfec033",
-        "title": "Revenue Operations Data Analyst Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1793025959,
-        "date_posted": 1793025814,
-        "url": "https://jobs.lever.co/pattern/84c10630-d414-4ad6-a195-05b0691fa97a/apply",
-        "locations": [
-            "Lehi, UT"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Lehi, UT",
-                "normalized": {
-                    "city": "Lehi",
-                    "region": "Utah",
-                    "region_code": "UT",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "Danaher",
         "id": "10a05117-a7ef-46fb-8efd-30906c28cd60",
         "title": "Supply Chain AI Co-op",
@@ -150084,38 +150190,6 @@
                     "region_code": "WA",
                     "country": "United States",
                     "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Meta",
-        "id": "2cec1cec-b0bf-46a3-9d1b-24fd23b3e0f1",
-        "title": "Battery Engineering Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1793053113,
-        "date_posted": 1793052947,
-        "url": "https://www.metacareers.com/jobs/938682979075854",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Sunnyvale, CA",
-                "normalized": {
-                    "city": "Sunnyvale",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
                 },
                 "type": "onsite",
                 "unresolved": false,
@@ -170467,38 +170541,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "First PREMIER Bank",
-        "id": "256b1ade-b5cb-4c2e-a3e7-3212d1b09239",
-        "title": "Marketing Analytics Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1795827237,
-        "date_posted": 1795478400,
-        "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Analytics-Internship_R-568-1",
-        "locations": [
-            "Sioux Falls, SD"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Sioux Falls, SD",
-                "normalized": {
-                    "city": "Sioux Falls",
-                    "region": "South Dakota",
-                    "region_code": "SD",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "UMB",
         "id": "f511ff65-2902-45e9-8d4d-cb8928453545",
         "title": "Artificial Intelligence Intern",
@@ -172864,40 +172906,6 @@
         ],
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Canadian Solar",
-        "id": "94714661-21c6-4c64-8f29-c95da3d8a76d",
-        "title": "Data Engineer Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1795829366,
-        "date_posted": 1795046400,
-        "url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
-        "locations": [
-            "Kitchener, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Kitchener, ON, Canada",
-                "normalized": {
-                    "city": "Kitchener",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -183809,6 +183817,42 @@
         ]
     },
     {
+        "category": "Software",
+        "company_name": "KLA",
+        "id": "e230a3a3-8725-4cd1-ba3b-ec5cd80fddba",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797030362,
+        "date_posted": 1796947200,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Ann Arbor, MI",
+                "normalized": {
+                    "city": "Ann Arbor",
+                    "region": "Michigan",
+                    "region_code": "MI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
         "category": "AI/ML/Data",
         "company_name": "Barry-Wehmiller",
         "id": "ad2ae893-8267-44ad-88ec-71a8778d1fa7",
@@ -184437,40 +184481,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "Tencent",
-        "id": "5d7f71ac-5019-4377-9a96-d95b20a6befe",
-        "title": "Multimodal Algorithm Researcher Intern - Omni-Modal",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1792758030,
-        "date_posted": 1782558562,
-        "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051-1",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Palo Alto, CA",
-                "normalized": {
-                    "city": "Palo Alto",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "Connelly Partners",
         "id": "a693592d-f4d2-458c-8493-e0f948817450",
         "title": "Data & Analytics Intern",
@@ -184706,40 +184716,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Baxter International",
-        "id": "2e53c2f5-077e-4720-b968-8f23c9087076",
-        "title": "R&D Software Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797260981,
-        "date_posted": 1797206400,
-        "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1",
-        "locations": [
-            "Raleigh, NC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Raleigh, NC",
-                "normalized": {
-                    "city": "Raleigh",
-                    "region": "North Carolina",
-                    "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -185753,74 +185729,6 @@
             "Bachelor's",
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Baxter International",
-        "id": "35a690dd-9ebe-4e5f-9d90-01d57d7d17fd",
-        "title": "Commercial Analytics Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797289718,
-        "date_posted": 1797206400,
-        "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1",
-        "locations": [
-            "Deerfield, IL"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Deerfield, IL",
-                "normalized": {
-                    "city": "Deerfield",
-                    "region": "Illinois",
-                    "region_code": "IL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Baxter International",
-        "id": "178a3b4d-e1d7-4571-b5cf-b63d747d8150",
-        "title": "Software Systems Engineer Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797289718,
-        "date_posted": 1797206400,
-        "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1",
-        "locations": [
-            "Raleigh, NC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Raleigh, NC",
-                "normalized": {
-                    "city": "Raleigh",
-                    "region": "North Carolina",
-                    "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -192835,72 +192743,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Ryder System",
-        "id": "896fdb2b-3da3-4863-9612-3c371efdc580",
-        "title": "AI Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797896342,
-        "date_posted": 1797811200,
-        "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323",
-        "locations": [
-            "Florida"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Florida",
-                "normalized": {
-                    "city": null,
-                    "region": "Florida",
-                    "region_code": "FL",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Centific",
-        "id": "fa966e79-e537-49b5-b3a2-7f3ad2552f3b",
-        "title": "Technical Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1797896169,
-        "date_posted": 1797811200,
-        "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1",
-        "locations": [
-            "Remote in USA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in USA",
-                "normalized": {
-                    "city": "Remote In Usa",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Hardware",
         "company_name": "AMETEK",
         "id": "af918ecd-69c1-420e-b7dd-9b3086a6000c",
@@ -193362,6 +193204,664 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Bosch Home Comfort",
+        "id": "6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
+        "title": "Software Engineer Intern - Agentic AI Platform",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797955224,
+        "date_posted": 1797948077,
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Techo-Bloc",
+        "id": "2b9356fc-646a-46f2-adb4-902f5fcdd4dd",
+        "title": "Data Management Intern - Operations",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1797966944,
+        "date_posted": 1797955285,
+        "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360",
+        "locations": [
+            "Saint-Hubert, Longueuil, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Saint-Hubert, Longueuil, QC, Canada",
+                "normalized": {
+                    "city": "Saint-hubert",
+                    "region": "Longueuil",
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Eaton",
+        "id": "ae4e610c-7c28-465c-a2c9-138d18c8e2cf",
+        "title": "Electronics Hardware Engineer Intern - Research & Development Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797966722,
+        "date_posted": 1797966719,
+        "url": "https://eaton.eightfold.ai/careers/job/687240985494",
+        "locations": [
+            "Moon Twp, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Moon Twp, PA",
+                "normalized": {
+                    "city": "Moon Twp",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Leidos",
+        "id": "24fb4ac0-dc76-485b-8995-3655af4dd6e2",
+        "title": "AI/Automation Development Intern - Assessment & Authorization",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797966623,
+        "date_posted": 1797897600,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+        "locations": [
+            "Remote in USA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "GVF Group",
+        "id": "ebc7313f-fbd6-4cdc-8342-beab1933d017",
+        "title": "Junior AgInt Specialist Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797969270,
+        "date_posted": 1797969078,
+        "url": "https://gvf.bamboohr.com/careers/251/",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Cambridge, ON, Canada",
+                "normalized": {
+                    "city": "Cambridge",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Alterra Labs",
+        "id": "099611e1-ab18-498b-949f-06577e0efaf3",
+        "title": "Research Fellow",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797968882,
+        "date_posted": 1797897600,
+        "url": "https://jobs.ashbyhq.com/alterra-labs/2e1bc073-1526-4ed5-813d-7c961240c18c/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Rio Tinto",
+        "id": "9818149e-4c13-4685-a7db-a5bb956076bf",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797968775,
+        "date_posted": 1797897600,
+        "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032",
+        "locations": [
+            "Superior, AZ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Superior, AZ",
+                "normalized": {
+                    "city": "Superior",
+                    "region": "Arizona",
+                    "region_code": "AZ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Vallourec",
+        "id": "d7e43a37-e920-482a-98e2-1f2f6ae61f56",
+        "title": "Supply Chain Planning & Business Intelligence Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797968346,
+        "date_posted": 1797968330,
+        "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Savannah River National Laboratory",
+        "id": "647e420b-c984-4efd-a98a-121c3fd5d505",
+        "title": "Global Security Software Engineer ASPIRE Undergraduate Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797967822,
+        "date_posted": 1797967724,
+        "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
+        "locations": [
+            "Aiken, SC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Aiken, SC",
+                "normalized": {
+                    "city": "Aiken",
+                    "region": "South Carolina",
+                    "region_code": "SC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Copart",
+        "id": "b7365614-9857-472e-b53b-657eaf52dbe3",
+        "title": "Strategic Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797967849,
+        "date_posted": 1797897600,
+        "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Dallas, TX",
+                "normalized": {
+                    "city": "Dallas",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Analog Devices",
+        "id": "f0463f42-de53-4151-9f0a-66a2bacd6fac",
+        "title": "Design Verification Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797970358,
+        "date_posted": 1797897600,
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Chandler, AZ",
+                "normalized": {
+                    "city": "Chandler",
+                    "region": "Arizona",
+                    "region_code": "AZ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "e7e2988a-ea44-4540-ab23-4a764f30d516",
+        "title": "System Engineer Intern - HBM",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797969985,
+        "date_posted": 1797897600,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704",
+        "locations": [
+            "Boise, ID"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Boise, ID",
+                "normalized": {
+                    "city": "Boise",
+                    "region": "Idaho",
+                    "region_code": "ID",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Tapestry",
+        "id": "18bae06c-b02b-45ee-b924-3f37087773a5",
+        "title": "AI PhD Resident - Research Scientist",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797969803,
+        "date_posted": 1797965708,
+        "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994309002",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Mountain View, CA",
+                "normalized": {
+                    "city": "Mountain View",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Tapestry",
+        "id": "2a9b1f5f-b7d4-43e8-8d70-c3ddf211bd98",
+        "title": "PhD Resident - Machine Learning & Optimization",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797969821,
+        "date_posted": 1797882647,
+        "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994312002",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Mountain View, CA",
+                "normalized": {
+                    "city": "Mountain View",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Huawei",
+        "id": "eaff9ecc-2278-4315-8472-d181af106d6a",
+        "title": "Researcher, Digital Agents Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797969663,
+        "date_posted": 1797968701,
+        "url": "https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Markham, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Montreal, QC, Canada",
+                "normalized": {
+                    "city": "Montréal",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Markham, ON, Canada",
+                "normalized": {
+                    "city": "Markham",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Faith Technologies",
+        "id": "79149403-796b-4740-82cb-c6bdfe62e985",
+        "title": "Digital Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797981123,
+        "date_posted": 1797897600,
+        "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Menasha, WI",
+                "normalized": {
+                    "city": "Menasha",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Encepta",
+        "id": "4d6c2314-1f23-44a3-b29f-cf0031fbc575",
+        "title": "Data Architecture Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1797980766,
+        "date_posted": 1797980692,
+        "url": "https://encepta.bamboohr.com/careers/190/",
+        "locations": [
+            "Burnaby, BC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Burnaby, BC, Canada",
+                "normalized": {
+                    "city": "Burnaby",
+                    "region": "British Columbia",
+                    "region_code": "BC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Meta",
+        "id": "13c14bb4-75a9-4378-adf9-a0023ded3f94",
+        "title": "Research Intern - Machine Perception for Input and Interaction, PhD",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797984002,
+        "date_posted": 1797983976,
+        "url": "https://www.metacareers.com/jobs/954075164459022",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Heron Power",
+        "id": "4394f2b2-b072-4aad-bea7-fef2e91ed40b",
+        "title": "Electronics Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797993195,
+        "date_posted": 1797984000,
+        "url": "http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true",
+        "locations": [
+            "Scotts Valley, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Scotts Valley, CA",
+                "normalized": {
+                    "city": "Scotts Valley",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
