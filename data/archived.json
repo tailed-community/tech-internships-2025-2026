@@ -1253635,7 +1253635,7 @@
         "company_name": "NewsBreak",
         "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
         "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -1268938,7 +1268938,7 @@
         "company_name": "Rippling",
         "id": "0271dfee-afcf-4a95-ad39-156710edc8ce",
         "title": "Machine Learning Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -1583482,7 +1583482,7 @@
         "company_name": "Lyft",
         "id": "c7c17455-a74b-4c94-b5fd-3e46dc9867de",
         "title": "Applied Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1789407,7 +1789407,7 @@
         "company_name": "Eridu AI",
         "id": "f15013ab-bc88-41a1-b7fc-084a31cdfa69",
         "title": "ASIC Architecture Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -1807312,7 +1807312,7 @@
         "company_name": "ManTech",
         "id": "907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
         "title": "C++ Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -1820604,7 +1820604,7 @@
         "company_name": "Bank of Montreal",
         "id": "e2826a50-1d95-4c56-9ca3-5e3fe84ffa9d",
         "title": "Business Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1820638,7 +1820638,7 @@
         "company_name": "Bank of Montreal",
         "id": "bf9299ac-aa72-49a9-ba23-ac1b89596bed",
         "title": "Agile Center of Excellence Co-op Intern - 4 Months",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1820706,7 +1820706,7 @@
         "company_name": "Bank of Montreal",
         "id": "04b4dbd1-b727-40f2-9ac5-7dd5fe47a411",
         "title": "Product Associate Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1821861,7 +1821861,7 @@
         "company_name": "Bank of Montreal",
         "id": "8e926a21-4df9-4b2d-b36c-eb60640b6d11",
         "title": "Regulatory Data Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1821895,7 +1821895,7 @@
         "company_name": "Bank of Montreal",
         "id": "20121440-8762-49f1-90f5-e7338ce8e83f",
         "title": "Valuation Product Controls Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1825215,7 +1825215,7 @@
         "company_name": "Bank of Montreal",
         "id": "840df014-b6ce-43ef-8117-21c0c2d793ac",
         "title": "Data Analyst Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1825318,7 +1825318,7 @@
         "company_name": "Bank of Montreal",
         "id": "6d7c8aff-38bf-47ae-9a8f-d0e59340c82d",
         "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -1881102,7 +1881102,7 @@
         "company_name": "NetraDyne",
         "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
         "title": "AI Research & Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -1902935,7 +1902935,7 @@
         "company_name": "HCompany",
         "id": "1da11692-f148-4811-84a0-5cc9dae28767",
         "title": "Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -1928506,6 +1928506,1240 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "07c5dd9d-1409-49c4-b614-148b14b20a6f",
+        "title": "GIS Intern - Grid Scale Renewables",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798362770,
+        "date_posted": 1798280207,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "38199247-7e32-464c-855d-a7f04cf83905",
+        "title": "AI Governance & Agent Development Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798364366,
+        "date_posted": 1798280178,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "326ab59d-8d31-46c9-a7ce-64c81a4614e0",
+        "title": "Application Integration Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280214,
+        "url": "https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "31883465-3766-474b-a6f8-fb111d17d6c1",
+        "title": "Performance Analytics Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280171,
+        "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "95458288-f6aa-4456-af8c-1e335478c3cb",
+        "title": "Application Development Intern - Grid Scale Renewables GIS",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798367438,
+        "date_posted": 1798280206,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Product",
+        "company_name": "CLEAR",
+        "id": "878e8e77-b9e5-4039-b2ed-2dca827acb78",
+        "title": "Product Intern - Travel",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798344847,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Product",
+        "company_name": "CLEAR",
+        "id": "45f4e4b5-073e-443f-bb99-83c390f56bed",
+        "title": "Product Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798344811,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "CLEAR",
+        "id": "25c61361-a832-45f9-85f8-46bfb5d38014",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798345035,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "American Industrial Transport",
+        "id": "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
+        "title": "Software Development & Quality Assurance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798368000,
+        "date_posted": 1798367938,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
+        "locations": [
+            "St Charles, MO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "St Charles, MO",
+                "normalized": {
+                    "city": "St Charles",
+                    "region": "Missouri",
+                    "region_code": "MO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "American Industrial Transport",
+        "id": "2b1ac3f8-c8d7-48a9-aa87-c6865a53c957",
+        "title": "Data & Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798367998,
+        "date_posted": 1798367937,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114",
+        "locations": [
+            "St Charles, MO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "St Charles, MO",
+                "normalized": {
+                    "city": "St Charles",
+                    "region": "Missouri",
+                    "region_code": "MO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "8266faa7-d95e-4215-ae59-f05ee2b77d77",
+        "title": "GIS Intern - Grid Scale Renewables",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798366713,
+        "date_posted": 1798280206,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Associate's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "792204ec-07da-425d-b112-8daf29bdb2ff",
+        "title": "Performance Reporting Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798366355,
+        "date_posted": 1798280189,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "4fe9fdca-ff2d-4c87-a8d4-31510d1fee43",
+        "title": "Data Transformation Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798365061,
+        "date_posted": 1798280213,
+        "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Quant",
+        "company_name": "Dare",
+        "id": "f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
+        "title": "Trading Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798383986,
+        "date_posted": 1796827121,
+        "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+        "locations": [
+            "London, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "London, UK",
+                "normalized": {
+                    "city": "London",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Beech-Nut Nutrition Company",
+        "id": "c2791fe4-86ce-49a0-bf10-22f6b2324d23",
+        "title": "Category and Business Analytics Intern - Sales",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413887,
+        "date_posted": 1798413726,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1",
+        "locations": [
+            "New Jersey",
+            "Amsterdam, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "New Jersey",
+                "normalized": {
+                    "city": null,
+                    "region": "New Jersey",
+                    "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Amsterdam, NY",
+                "normalized": {
+                    "city": "Amsterdam",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Beech-Nut Nutrition Company",
+        "id": "3a810549-2123-4c4a-9f29-c86db72555c2",
+        "title": "Engineering Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798413903,
+        "date_posted": 1798413726,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8",
+        "locations": [
+            "Amsterdam, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Amsterdam, NY",
+                "normalized": {
+                    "city": "Amsterdam",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "OceanFirst Bank",
+        "id": "edfed8bc-68b4-4981-afb9-29803a3a0e05",
+        "title": "Department Intern - Data and Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413481,
+        "date_posted": 1798413380,
+        "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+        "locations": [
+            "Red Bank, NJ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Red Bank, NJ",
+                "normalized": {
+                    "city": "Red Bank",
+                    "region": "New Jersey",
+                    "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "OceanFirst Bank",
+        "id": "3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
+        "title": "Data and Engineering Intern - Data and Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413507,
+        "date_posted": 1798413379,
+        "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
+        "locations": [
+            "Red Bank, NJ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Red Bank, NJ",
+                "normalized": {
+                    "city": "Red Bank",
+                    "region": "New Jersey",
+                    "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Geronimo Power",
+        "id": "0a61ecc5-b5f0-409e-846e-4a54efe5a7ad",
+        "title": "GIS Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798413369,
+        "date_posted": 1798413296,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1",
+        "locations": [
+            "Bloomington, MN"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Bloomington, MN",
+                "normalized": {
+                    "city": "Bloomington",
+                    "region": "Minnesota",
+                    "region_code": "MN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Geronimo Power",
+        "id": "e3ed02a8-1fa4-49c8-a5ef-5a4beeb7eaf3",
+        "title": "Meteorology Performance Analysis Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413358,
+        "date_posted": 1798413298,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1",
+        "locations": [
+            "Bloomington, MN"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Bloomington, MN",
+                "normalized": {
+                    "city": "Bloomington",
+                    "region": "Minnesota",
+                    "region_code": "MN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Plymouth Rock Assurance",
+        "id": "58db9cdc-d8da-4f29-98fa-4a57764dc1fa",
+        "title": "Data Science Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1798412941,
+        "date_posted": 1798412789,
+        "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+        "locations": [
+            "Boston, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Boston, MA",
+                "normalized": {
+                    "city": "Boston",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "RouteOne",
+        "id": "f286d4ad-8c70-4786-a938-e304284f3b9b",
+        "title": "Business Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798415651,
+        "date_posted": 1798415499,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1",
+        "locations": [
+            "Farmington Hills, MI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Farmington Hills, MI",
+                "normalized": {
+                    "city": "Farmington Hills",
+                    "region": "Michigan",
+                    "region_code": "MI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "RouteOne",
+        "id": "1019488b-b98c-449c-b169-9ebcc6a1d9c5",
+        "title": "Software Engineer Intern - Java",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798415651,
+        "date_posted": 1798415499,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+        "locations": [
+            "Farmington Hills, MI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Farmington Hills, MI",
+                "normalized": {
+                    "city": "Farmington Hills",
+                    "region": "Michigan",
+                    "region_code": "MI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "RouteOne",
+        "id": "0f6b86d9-4675-4785-95d0-5e1eb7c60a7b",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798415653,
+        "date_posted": 1798415499,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+        "locations": [
+            "Farmington Hills, MI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Farmington Hills, MI",
+                "normalized": {
+                    "city": "Farmington Hills",
+                    "region": "Michigan",
+                    "region_code": "MI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "TransTech Group",
+        "id": "26fbfec7-c9e7-41b6-b2ae-a82a58c7fc92",
+        "title": "Business Data Analyst Intern - AI & Fabric",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798415319,
+        "date_posted": 1798415279,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1",
+        "locations": [
+            "Chagrin Falls, OH"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Chagrin Falls, OH",
+                "normalized": {
+                    "city": "Chagrin Falls",
+                    "region": "Ohio",
+                    "region_code": "OH",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "HORIBA",
+        "id": "3fac1920-0d6d-48e7-8a5f-c1dd11817f59",
+        "title": "Technical Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798415155,
+        "date_posted": 1798415015,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1",
+        "locations": [
+            "United States"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "United States",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Advantest",
+        "id": "5f03d209-17b9-4faa-80c1-bfa0abab06c7",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798414953,
+        "date_posted": 1798414813,
+        "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Associated",
+        "id": "f82cf093-2110-4a0c-8316-bce6662b77de",
+        "title": "Lifecycle Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798414758,
+        "date_posted": 1798414595,
+        "url": "https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106",
+        "locations": [
+            "Hanover Park, IL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Hanover Park, IL",
+                "normalized": {
+                    "city": "Hanover Park",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Seminole Electric Cooperative",
+        "id": "529ac514-7af5-411a-adbe-302634e3d4d6",
+        "title": "Load Forecasting Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798414753,
+        "date_posted": 1798414590,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Tampa, FL",
+                "normalized": {
+                    "city": "Tampa",
+                    "region": "Florida",
+                    "region_code": "FL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Simmonds Precision Products",
+        "id": "a608baba-5b05-435d-8b46-c39ff80b3ee0",
+        "title": "Software Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798414636,
+        "date_posted": 1798414511,
+        "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
+        "locations": [
+            "Vergennes, VT"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Vergennes, VT",
+                "normalized": {
+                    "city": "Vergennes",
+                    "region": "Vermont",
+                    "region_code": "VT",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Boston Public Health Commission",
+        "id": "f3e708b5-ce6e-4a3c-91f6-6cf8b45c4d95",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798414381,
+        "date_posted": 1798414293,
+        "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
+        "locations": [
+            "Boston, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Boston, MA",
+                "normalized": {
+                    "city": "Boston",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Boston Public Health Commission",
+        "id": "e5f6277a-9b8e-4ecc-8d00-10525d4b8209",
+        "title": "Health System Navigator Intern - School Based Health Centers",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798414401,
+        "date_posted": 1798414291,
+        "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606",
+        "locations": [
+            "Boston, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Boston, MA",
+                "normalized": {
+                    "city": "Boston",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Boston Public Health Commission",
+        "id": "bfa2a2f7-b844-42b7-9393-91fdde11eea5",
+        "title": "I³ Fellow",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027"
+        ],
+        "date_updated": 1798414401,
+        "date_posted": 1798414292,
+        "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243592306",
+        "locations": [
+            "Boston, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Boston, MA",
+                "normalized": {
+                    "city": "Boston",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Milwaukee Bucks",
+        "id": "d8cc37e5-d2e4-4fa4-9601-269381ecdeb5",
+        "title": "Digital Platforms Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798417299,
+        "date_posted": 1798417170,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38",
+        "locations": [
+            "Milwaukee, WI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Milwaukee, WI",
+                "normalized": {
+                    "city": "Milwaukee",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Milwaukee Bucks",
+        "id": "3070a227-12d4-46ca-b42b-63352d99a562",
+        "title": "Business Strategy & Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798417299,
+        "date_posted": 1798417170,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38",
+        "locations": [
+            "Milwaukee, WI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Milwaukee, WI",
+                "normalized": {
+                    "city": "Milwaukee",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Milwaukee Bucks",
+        "id": "052185ba-4b96-4d6c-9c03-210134fddb0a",
+        "title": "Research and Insights Intern",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1798417305,
+        "date_posted": 1798417171,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1",
+        "locations": [
+            "Milwaukee, WI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Milwaukee, WI",
+                "normalized": {
+                    "city": "Milwaukee",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
